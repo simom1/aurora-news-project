@@ -1,51 +1,51 @@
 {
   "report_metadata": {
     "version": "2.0",
-    "last_updated": "2026-12-02T06:00:03.504224",
-    "report_date": "2026-12-02",
+    "last_updated": "2026-12-03T06:00:04.003788",
+    "report_date": "2026-12-03",
     "title": "AURORA | 战略情报简报"
   },
   "prices": [
     {
       "name": "黄金 XAU/USD",
-      "price": "3,630.50",
-      "change": "-0.96%",
-      "up": false
+      "price": "3,686.30",
+      "change": "+1.62%",
+      "up": true
     },
     {
       "name": "白银 XAG/USD",
-      "price": "43.35",
-      "change": "+0.99%",
+      "price": "44.74",
+      "change": "+4.55%",
       "up": true
     },
     {
       "name": "WTI 原油",
-      "price": "86.36",
-      "change": "+4.81%",
+      "price": "87.49",
+      "change": "+1.25%",
       "up": true
     },
     {
       "name": "布伦特 Brent",
-      "price": "92.04",
-      "change": "-3.78%",
+      "price": "93.03",
+      "change": "-1.86%",
       "up": false
     },
     {
       "name": "英伟达 NVDA",
-      "price": "156.67",
-      "change": "+2.70%",
-      "up": true
+      "price": "151.72",
+      "change": "-3.16%",
+      "up": false
     },
     {
       "name": "比特币 BTC",
-      "price": "60,327.83",
-      "change": "+1.33%",
-      "up": true
+      "price": "59,089.68",
+      "change": "-0.89%",
+      "up": false
     },
     {
       "name": "美元指数 DXY",
-      "price": "104.74",
-      "change": "+0.34%",
+      "price": "104.84",
+      "change": "+0.12%",
       "up": true
     }
   ],
@@ -54,48 +54,48 @@
       "title": "贵金属情报（黄金/白银）",
       "game_theory": {
         "bull_drivers": "地缘政治溢价走高 (中东局势升级) & 美联储货币政策宽松预期升温",
-        "bear_drivers": "美元指数强势表现 & 美债实际收益率高企对无息资产形成挤压"
+        "bear_drivers": "美债收益率上升施压黄金"
       },
       "items": [
         {
-          "title": "欧元/美元、黄金预测：值得关注的两项交易 - StoneX",
-          "desc": "欧元/美元、黄金预测：值得关注的两笔交易 StoneX",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYUU2TTVRWFpJdXFJRzdKT3dvT2txeDc1ejFPX1hLRThSQnpqbnZWdDg1aDhMbVpCUWdjZ0RMd0dHWXdOalVZZUttSDhvbWd1QWtlTTdqYkw1ZlZ3WEh6MEhUTHJQcGZsZVNldm9Gd2RaX0R0VWdHb0VLRFJnNVJ2LWJBSU43Nk1lb3pSRVl0XzZacWk0NmliQ1k2TQ?oc=5",
-          "timestamp": "12:32:24Z",
-          "source": "StoneX",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "闪光虫黄金买家发起奥兰治县黄金卖家教育计划 - 雅虎财经",
-          "desc": "Glitter Bug Gold Buyers 发起奥兰治县黄金卖家教育计划 雅虎财经",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFNyQzhVZlo3cXc3LUZjRUxYcV9NeGUzQlJTbjFEbzRmZDR4Y3R1cUFwMnY3aC16SDBhM1JObnNpYl9hLUlYZDhpMHhQeTk0dE1wNkExUEktQWZPTzdHT0dUSnJlN1B3Tm84c0I2dG01cm1hQjh2aFItZXdiUkdJeHJKc1dBYUg4aGVXbW83aTlpZDY3azJPOWs0elRvQURvSGtldg?oc=5",
-          "timestamp": "15:00:00Z",
+          "title": "黄金和白银价格连续第三个月下跌 - 雅虎财经",
+          "desc": "黄金和白银价格连续第三个月下跌 雅虎财经",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeHVGNUxid0pIZnJMcGc2OXRxLUdKT2hfajc5RnhIUjFXZFBPMDhndWpFMm45Z2s5a2pZS2V3SXlfRGZLSFdaMmFOVjBNRU9YQWhWdGRvSGpDRGNrX0JhM0UxeUFaOE16M3p6TmNkZFctN0tJRFl3X21pc2pCanNEd1JRcEcxT210VHZld2J6Skd1VTNmT0EwZGpVTXN2Rk0?oc=5",
+          "timestamp": "19:22:56Z",
           "source": "Yahoo Finance",
           "sentiment_score": 0.0
         },
         {
-          "title": "尽管收益率上升，黄金仍走高。买家可以清算 3,700 美元吗？ - 投资直播",
-          "desc": "尽管收益率上升，黄金仍走高。买家可以清算 3,700 美元吗？  投资直播",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQa2E1MjNxQm14Y3B2NVJGTmlpQXJpaVI4SDFBVzROdnVXaW1nWko4dVhsbDNXRWVJSDVsdUZqN1ZBSm9EbTlURUNqMnNmdVFuZmdHYktNdVVpQ1J3NmJiNGtJYW1PTG8wYVlmZzJSWTd1cG4zLW5zUURGUm8xN3hiSllMNmVsS3QtVk9DQ2dJcG8tMmFFcW1ydGtsQWdXc1hYQ1U0?oc=5",
-          "timestamp": "14:54:18Z",
+          "title": "黄金技术分析：黄金正在走高，但要保持势头还有更多工作要做。 - 投资直播",
+          "desc": "黄金技术分析：黄金正在走高，但要保持势头还有更多工作要做。  投资直播",
+          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMTVwMG8zU1VHU1FmazJUVDdsRXhJdjdpaDhSVWZlWWpXX05CdHRMWkFLamppdS1YYXRRUGx2S1M5UUZnQjItQl9pSUxtWktZQ0FEU0RkS1ZDQ2R6dVpHeWJaYVQ3TWkzOW9lY1BhTGo2U0p6UUstNFVvRkZ3dHhzSFBWSVBWaGZRVlVYeFRNVC1ZZVBkSmh4RF9ac3BDVmQ4dmMzV0ZybTNhSTd6WlpsWEQya0QtUTZNendvZlZFMVkyZzhQNmdKU053MA?oc=5",
+          "timestamp": "14:08:36Z",
           "source": "investingLive",
           "sentiment_score": 0.5
         },
         {
-          "title": "黄金前景：美联储加息迫在眉睫，美元坚挺限制黄金/美元上行 - FOREX.com",
-          "desc": "黄金前景：随着美联储加息迫在眉睫，美元的弹性限制了黄金/美元的上涨  FOREX.com",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWV9BRHRXQm14OFFBNlAxVmdGM3ZJRU15SGtiU1RkWm9KNTE2M05DU1pHSTRYc0d2T0ZzaEZhaHdkazczdFBNYWZ4LU5XTWtjQlpQeW9wdmcxa3ZnYW5jY2wxZFppWkk1NmJ2d0dScl9FdTZLV1RHNDBqQnBWMnZhSUxwTDRIY1RZWDdDbkYtYzUtS0hpQWNRaHgyRGFpRXdvdTFrUFVzb0YyNVlYN0t2ckVCbDU?oc=5",
-          "timestamp": "19:41:24Z",
-          "source": "FOREX.com",
-          "sentiment_score": 0.5
+          "title": "美联储12月加息迫在眉睫，黄金连续第三个月下跌-今日原油价格石油价格网",
+          "desc": "随着 12 月美联储加息的临近，黄金连续第三个月下跌 | 今天原​​油价格石油价格网",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYXRMSnlwVThxc05fVGlHVjNxakFxajE5dE1UY2l4QnRQLVJCZGRsUF9aVmZ2SWZZMV9QcmRGTFRGU2NfMU9SWWtPNzlNU05LQ0pNcHA1ejRwVmdVLXNLejZsQkp0UEtQZURjQzVqVXhteDBaVWZwZFBGT3YwWnV0Qktra1ZRdHhnZVBndHFycTUxSXktTHdrM055U04tYUpqT2hyb0J4YVhITFlsN0RqYXFacFLSAboBQVVfeXFMT2NpbGtmanJtTVd2N2ZMN21mWUxrYUlVX3NTNzJsLTlfLVY3MzFDWTBnYnp2S2xfZmtNM1BtdnFaTXhObjF2M2E4Y0dNclBZRWtEWUpzdW51cXVuZXBpOWJKWWtqd0FZc3RuUkhrOXAwZWUtTWxZYzFYRmNVZWdwZzEwLXltWllCdWtRQllFaTEtTTFKTGRUYmNVSTJCYUpqeDEwRThUckZHd2R3UWtIZkVTcmQ3cEdMdmhn?oc=5",
+          "timestamp": "18:00:00Z",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "sentiment_score": 0.0
         },
         {
-          "title": "黄金和白银投资：为什么大宗商品可能会损害您的长期退休计划 - 服务那些服务的人",
-          "desc": "黄金和白银投资：为什么大宗商品可能会损害您的长期退休计划",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQVnljU25VZ1RVMmt2cXF4N2dGYzdyRllobEZuc3NsaUp1MFcxVThuY1k3MGhGOW5od0VuQlBtYmhLS1JGQzctLUNuclEwSUxtNFJfMThNaW1MWl9QSkU1a0l5cmZlaTZXVTdaN1Rkalc5UVc1N0NrYWpyeWxNalp4U09uN1YtSWVWeDZ5MHQ1UEg3ZXUzdVVMVmFLTmtpYTFtMlR0SFRNNjVWa2c?oc=5",
-          "timestamp": "08:00:00Z",
-          "source": "Serving Those Who Serve",
-          "sentiment_score": 0.0
+          "title": "Gold and silver: How much bearish news is already priced in? - 盛宝",
+          "desc": "黄金和白银：有多少利空消息已被消化？  盛宝",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOX2tFRWhBVms4QzU0TWdZdGlCYnliVUthNjh2S2pWUkc1ZWJDbURUX1RyM0dCUF82SnRCbTJKVHpCcTd0M3lfOTVHMXVXb1hVRmQwaXY2eE5LRFJqU0RadzQtZFhYSkl5TXAzS2FKblJpMHVDM2dkdzhmOGp5cXNzaEdSMjExVHhVWWg2V2tnQ3EwR09BSVdyYlBjTEF2N3BPc3p3Qlh1NXVMUHVqY2tPZVFYSlVQUEFMcVE?oc=5",
+          "timestamp": "10:30:00Z",
+          "source": "Saxo",
+          "sentiment_score": -0.5
+        },
+        {
+          "title": "为何华尔街支持 2027 年大宗商品 - FXEmpire",
+          "desc": "为何华尔街支持 2027 年大宗商品 FXEmpire",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdkEtZUhlRVYweG13NXRROUlSWktQdkJLZ2V0ZzE5ai1kbEtOTmhWLVQwRXJMME1BTzVWdnlIV3Jsa1gtWmtSUlh2eHp0azBLalk0eFlMcl90S2lkeTRHR0pXcXY0VVFJTmxLejM0dzZpcnk2RHBBVV9CSVBFV2ltdFA1MmctdDJYLXNlSlI1WEVvWDY5ME9nZ05SMEJwRlk?oc=5",
+          "timestamp": "05:39:00Z",
+          "source": "FXEmpire",
+          "sentiment_score": 0.5
         }
       ]
     },
@@ -105,7 +105,48 @@
         "bull_drivers": "地缘紧张局势威胁海上供应链 (红海/霍尔木兹海峡)",
         "bear_drivers": "全球主要经济体原油库存增加"
       },
-      "items": []
+      "items": [
+        {
+          "title": "随着供应过剩言论的升温，海湾石油出口暴跌 - 今日原油价格石油价格网",
+          "desc": "随着今日原油价格上涨，海湾石油出口暴跌石油价格网",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQjhjMWF4MDlYUVlWQUtBV0lXa3I3Ty1FcVZtU19yeXNOeEd3cW9YTGY0eUZJMUUzN01icDhXNjFBalYwbkJfREhUYkZVdWh5UjhZMWNFXzhQYkRLdjdibGhiN0Y3NmY2SXkyc1VDYmN0d1BNOHJ2QWh4c2xLdlBhT3pzMWNpUGdya19QSUVn0gGTAUFVX3lxTE9WTjVFOFhpNk1nTzl6anRkM2lMTTJsQmZRZE5LWGthS3JxSFZ6ajhqMjY1ZW5HR0p1ZV9nMkdkSnM4eXRiTHBmcTF5MlVCVXdWUmQyZ3FVejQ4Vkx1WW5PZ0E5aklwTDdIOTlDMmRUazlhQ0xvZFN5aHoxY1lQeUp0VXJtYWc5VS1ISjNUMEh0QXBEZw?oc=5",
+          "timestamp": "21:00:00Z",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "等待近15年后肯尼亚开始开采原油 - 路透中文网",
+          "desc": "肯尼亚在等待近 15 年之后开始开采原油 路透",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOc3otQzhOVThHVFhGNk5Ya1o4blJ5UWlQeGZ2bzFZNmRWTWRqdkhGWGtFU01FMlBLM0Y3cnVVeV9aUDBzUm1aQldzUzF3bk5CUTNZSTF3MUh6dU9vOHlFS0twRV9oXzdMblFvSjluOWFOSjN2LU1EQnN1VjVTbW1fSHhzcXBoT2IyeURSeDFYZ1FHQzctMXMyVVNBNElPckdTdFhVaC15TjRNMmRaRkRoQ1BYRzlMZw?oc=5",
+          "timestamp": "03:05:00Z",
+          "source": "Reuters",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "美国原油库存延长至四个星期 - 华尔街日报",
+          "desc": "美国原油库存延长至四个星期 华尔街日报",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUmFKSW82aUk0TzBUb2Q2WjNsTE9mUnAxZmF5Q1dycnpzTFFmRExTLTNSMVFGYmlMbUs0UGRYMU5tRUZXaEdGUDExRURPazZTMnNMSm9EWVROb2VSeGNfNUQ2Mk5WN1FQdXFWUGg4R25hckhUNE5iamxZTVQxek5TbGxLdDU0SUZQQldQYmUtdXo3TU1nc3JGNnRDYVdMd0FnUXc?oc=5",
+          "timestamp": "16:06:00Z",
+          "source": "WSJ",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "截至 2026 年 12 月 1 日的当前油价 - 财富",
+          "desc": "截至 2026 年 12 月 1 日的当前油价",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tVk9uSlZMWndYdGpVU1dFVmlGaG54b21BR19qcXI0T3hMXzlpQ1BsczB6OFFmaWNxMllYek9DSWFXYV9RRTBaaGpqRmxzbnFMMU8wNF9rVkRwaHhfZmFWLWFR?oc=5",
+          "timestamp": "12:30:00Z",
+          "source": "Fortune",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "夏威夷进口燃料以补充其唯一的炼油厂 - 美国能源信息署 (EIA) (.gov)",
+          "desc": "夏威夷进口燃料以补充其唯一的炼油厂美国能源信息管理局 (EIA) (.gov)",
+          "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9hQU5QZjNPeldDSHZZdjZrZEpFckFkaEVDUmdhODJiRFoxN2Z5N1BwaUFaRDg0SmFQOXg1anUteTZFQ0J6aWwyd3VMUFFDSE42bk9oVzlaTmNJVGc3R0dCVkZSdw?oc=5",
+          "timestamp": "14:05:21Z",
+          "source": "U.S. Energy Information Administration (EIA) (.gov)",
+          "sentiment_score": 0.0
+        }
+      ]
     },
     "ai_tech": {
       "title": "AI & 前沿科技",
@@ -115,18 +156,34 @@
       },
       "items": [
         {
-          "title": "与人工智能对话的下一种方式可能根本不说话 - 纽约时报",
-          "desc": "与人工智能对话的下一种方式纽约时报可能根本不说话",
-          "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uVnJ1a1NMWjREUU9Kc016cmU0Q0Jsb01lZjUzWjQ0RkhheTJEa2FETEx5UVJ3RzF3emdPVnRLYmRUekhLUG9WS1dlWFhOTmUtZEtXRDJkRVBKNW5uRHh3WGVXRG9sYW1wTEFfelNOZEVRNmFnTnlGLQ?oc=5",
-          "timestamp": "10:03:57Z",
+          "title": "谁让A.I.代理商在黑色星期五买东西？几乎没有人。 - 纽约时报",
+          "desc": "谁让A.I.代理商在黑色星期五买东西？几乎没有人。  纽约时报",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5LQ082S2ZDVkhETV91aHpzcjRJUm5fS25tOGR2UnMwTTJqQkNpWk14RGxZSjhVNkdFSkVVb0RpZXJpVW90Zm92VnFSR3ZiRHhIT1I3a1hjWXJWbkgzSkZ4dzJSVGNkd2h0SHhCUTkxY0IwTmo3REp0cFFRTU9uZw?oc=5",
+          "timestamp": "17:22:00Z",
           "source": "The New York Times",
           "sentiment_score": 0.0
         },
         {
-          "title": "伯纳姆呼吁全球对人工智能采取行动，以避免“重大伤害”——《卫报》",
-          "desc": "伯纳姆呼吁全球对人工智能采取行动，以避免“重大伤害”",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdFVhSExDVm12MzBPOGFmZ1JXV05PX2gtX2s5TlR1Qk00Z3owZEVHV244WUh1M1VxOXBtczNxaW9BNmMzZmZhQnNIbHpmS05EeTZiSVdMcnBTMlhGR3B4R2hvTnpxMV9vTU9ScEo1YVFlMjNiV2ZRcVpiTU5KZElQT2NnR3VheHl2ZXBBV2NYeHRLQlZoUWNFTWZSQ0w1Zzliejlj?oc=5",
-          "timestamp": "16:26:00Z",
+          "title": "桑德斯宣布人工智能国家进入紧急状态 - 国会山",
+          "desc": "桑德斯宣布人工智能国家进入紧急状态",
+          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPZk5Zc2xnVXFYZWtTbDkyOG53aTAtc2JIcGpMUEVpYVMtZ3c0dXcyeHYzb00tWGRLSzRVSGV0Vlc4YWxIUmN4anZnajE1UkNyV1BEWGgtaFRvZ3lQaHA0VEoxUGZDTnVpMUVtRWw3TjllTkRvdHFXSWxPOG50ZnRBX1FtQk9OclBBT3dv0gGQAUFVX3lxTFBjWlpGclZxRFB4R1g4NnBKSDUxcmwzU0lzN1RaYU9jOXJQQnA2SU16bGh2WDNYYUF5aGNTY251TzdZdV9udzBYZk5tOTlGdVlVbm9MVEdZM1BFYlljMGU1UnRLNVlwckJ6Mi1IR2hpWXVpc2o4dlRfWGVocFN2NkRMemUxRHBSbjRvYll0RzdUQw?oc=5",
+          "timestamp": "16:02:00Z",
+          "source": "The Hill",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "人工智能模型是否会让密码学面临风险？ - 经济学人",
+          "desc": "人工智能模型是否会让密码学面临风险？  经济学人",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnZyWkF3NU51cHJBeEdNaHdjRzFyT2pmN25fUTZsa1RtU1RfSUtfY1J3bUh6aFRMTDFtWXc2QVZ0bUQzYm1sRGoxNkRQSWlGWnBHQzlpNXVUWXI5c2FmV1Ntc3Jyc19uSUhPRnNzLWc2YXNpMEUyZ0tzUzlpdHpaZ0J3WXFwUW5rNmVhYmVXZm5tSHEwY1lodDlyX3daU24zdDY0Rg?oc=5",
+          "timestamp": "19:24:38Z",
+          "source": "The Economist",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "美国家长起诉谷歌，要求其在学校中“消除”Gemini AI技术 - 英国《卫报》",
+          "desc": "美国家长起诉谷歌，要求其在学校中“消除”Gemini AI 技术 - 卫报",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOVVpUcGczaEFsb08tbGtyVFhSTFJTekhQam5RZ0lHWkl0T2l5V0pSNDdpcjNoVWRiY3B2NHEzTXhKeUplbVF2amVtZjBlWVNBQjBKcFNuN1A3ZXBxbE1DVjc0NHpVMmIzaDhjbTdWVF9tNDBjcG1lVDJWZmc3XzJxc0dOOA?oc=5",
+          "timestamp": "02:38:00Z",
           "source": "The Guardian",
           "sentiment_score": 0.0
         },
@@ -136,22 +193,6 @@
           "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSTA1VDkyWkIyNExZTjVoaGNHVWhuT2EzMUFfdU1ybHFiU19tNEltR1p4MG45RW5oU1VoSFlaSDFOTzZhVE5xTXEtbE0tek9QSFFuUlF0XzN4N1FIV2VSZEstUVJUa2RFN201aE1hT0RZa0FBN1lJRHlJNFZfaDBaVEIxSXFuOWE1cGtESTVvdlByWjVYMnFUX09ITWpDSTBIcXBLZmdjTlE5NlA0aDRidXNxTS03blhTajYtUkpDNm5HWWtUNHdMUjB3?oc=5",
           "timestamp": "21:01:31Z",
           "source": "Reuters",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "英伟达如何成为价值数万亿美元的赚钱机器 - BBC",
-          "desc": "Nvidia 如何成为价值数万亿美元的赚钱机器 BBC",
-          "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkeHJSbkZBTW93MXhSOFNMV2RqQUNWS3Y2SlBaTUNJM0F3LWdlZ1EtazV3ZHBqSmRPOVhNTlVqbG9acjlSS2NzWlBhZXMyeHJpWWFoN0s1MkZ4Rk0?oc=5",
-          "timestamp": "10:22:28Z",
-          "source": "BBC",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "人工智能模型是否会让密码学面临风险？ - 经济学人",
-          "desc": "人工智能模型是否会让密码学面临风险？  经济学人",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRnZyWkF3NU51cHJBeEdNaHdjRzFyT2pmN25fUTZsa1RtU1RfSUtfY1J3bUh6aFRMTDFtWXc2QVZ0bUQzYm1sRGoxNkRQSWlGWnBHQzlpNXVUWXI5c2FmV1Ntc3Jyc19uSUhPRnNzLWc2YXNpMEUyZ0tzUzlpdHpaZ0J3WXFwUW5rNmVhYmVXZm5tSHEwY1lodDlyX3daU24zdDY0Rg?oc=5",
-          "timestamp": "19:24:38Z",
-          "source": "The Economist",
           "sentiment_score": 0.0
         }
       ]
@@ -164,43 +205,43 @@
       },
       "items": [
         {
-          "title": "圣安德鲁与十一世纪后教会外交的地缘政治 - 现代外交",
-          "desc": "圣安德鲁与现代外交 11 个世纪后教会外交的地缘政治",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1RuYnRVYUstMWJjYVlSQTEybzZLTm1VaGlRa0Q3bmR4THBrUnluZXpqc2ZfTUE1UGdKVnhfa3RpUkJPd0N4a2Z0R0FXc25fSmM1QzhWS3FSQ0JWd2xYMk41U0hwb1VaVTg4c3I4aERpYzlrN080X0ZvVkRZdXpEcFlSUXJwWXNQYk9nMzJhUC1kRW9DWW5yVE8yYVgtaVJOUzc1bkJWVmNjMExOejNNSDZSaHgyeGd0c0E?oc=5",
-          "timestamp": "18:00:17Z",
-          "source": "Modern Diplomacy",
+          "title": "投资者认为地缘政治将在 2027 年影响市场 - 路透中文网",
+          "desc": "投资者认为地缘政治将在 2027 年影响市场 路透",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNbGVCZGVZX0JJTmg0Z2Nac2dwUnl4R2FMVjI1RnJkenNGRlhBN21iM2ZicU42REhleUJlbzh3UVVldnBOQWdFcXR6bUtUSWxuTC10R2VPNWdQcTZMdERqa3RQZkNWbkNBRG13NG5QWHV2aV9Bbllad1gtMHFINzNvN0JZRVZUaE1XNGxYWDRmU3Y3QU5FQndnZFJCX2lGV2hXVW9r?oc=5",
+          "timestamp": "21:59:00Z",
+          "source": "Reuters",
           "sentiment_score": 0.0
         },
         {
-          "title": "地缘政治与商业：在全球碎片化时代建立韧性 - orfonline.org",
-          "desc": "地缘政治与商业：在全球碎片化时代建立韧性 orfonline.org",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQRmdIcDZYcHlBS2FHVWdyM0dSZE94TGFjUnZ1c04xRExDQm42MHRuMVAzRHBLc2dMVHB2ejB4VVIwWUtINWw3S01BUnNmZDFZaG5qcXNLNUhfRlhNT0lyWHhkVmUzMUFuY19DWElsM1RBVm53eVR4NTFZbldxSEM2dkJydjc3dUpLX0Ywd1h1R01lcGEyT3RkbUFaMFJBeGRadm9NZFlPNVMzTlpIV0pR?oc=5",
-          "timestamp": "19:14:51Z",
-          "source": "orfonline.org",
+          "title": "“多节点”是新的多极——地缘政治的未来",
+          "desc": "“多节点”是新的多极地缘政治未来",
+          "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBtSFFVMktoamRDR29FYmtoa3RQY0ZmZnU0Nkc0NGktb3NpT2VNNGFPWVFMbE1LWGJYdG43Y0dfVExhX2lleTVPbTBlNXdsRk1nSFppbXFKVFlLejNtQjhVUHI2cjNESEhHMHR3SzJEb25SUQ?oc=5",
+          "timestamp": "11:00:56Z",
+          "source": "Geopolitical Futures",
           "sentiment_score": 0.0
         },
         {
-          "title": "俄罗斯是否寻求遏制哈萨克斯坦务实的地缘政治？ - 外交官 – 亚太时事杂志",
-          "desc": "俄罗斯是否寻求遏制哈萨克斯坦务实的地缘政治？  外交官 – 亚太时事杂志",
-          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNenkydC05YlVIV3RPZTBkUTZ0Qno5SzRlc0VtZGdRc0NtUWZjRGttblJUNzFEakN0N0xzMFUycXE1amQwM2s5al81QjFQVUdNcV9zaHBzMThjaTY5RHcwQ0RSZ1VyaFlPSGlhWVdzSFdxX3I1V1p6c1l2SUtlN24yeUp5SXNyWUJQaWl0ZWRyZ2hMMDZRdlZSQVpCdw?oc=5",
-          "timestamp": "14:02:15Z",
-          "source": "The Diplomat – Asia-Pacific Current Affairs Magazine",
+          "title": "投资者认为地缘政治将在 2027 年影响市场 - TradingView",
+          "desc": "投资者认为地缘政治将在 2027 年改变市场 TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZkdOSXdRTTJuLWs3RWIyQVBsd1VUZmxUcTdvTkVrLWFFbGdPTGc0VHhlanl3bEN4SFJTX1BTWmkxNlV3RmptYzl5T0k4bWlvQmFFQzJWNTFUTlliS1VnZjBveTR1YVBSa19XVTNTOTlzRzRNRmwyMXV3bk8tYjEzdklPX0JNSm1Fb3FVcUVvaFdVbFh5bFhnVzV2a2pMaXRVV0QtZW9fWm5WbzYwMTdHbzJOenROT21HUWc?oc=5",
+          "timestamp": "21:56:36Z",
+          "source": "TradingView",
           "sentiment_score": 0.0
         },
         {
-          "title": "非洲之角国家：地缘政治、海洋野心和地区稳定 – 专栏 – 欧亚评论",
-          "desc": "The Horn Of Africa States: Geopolitics, Maritime Ambitions And Regional Stability – OpEd&nbsp;&nbsp;Eurasia Review",
-          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxObDdnS1V1Q0puZGIydndHNTkzODl0YlRxY2ZPcmRfRVV3S0x1WUlCM1hNQnRJZjhEbFh1eURvLWp4OHNPbGItT2V5ZTZTVW5COEZzSGd0a1JCTWFvU3RPb0N2U1VZS1dLY2laZXFPZUMwdklMUmJPektwNkF0WEhGVEpHRDRuMGVzeVJWRzNDeXQ4NUpEcUw2eHhNc3ZQMDllc0NBeTFmdzFGNm1tQ0JGcG5BY2NmU25JaW9KTWdzWVMyQQ?oc=5",
-          "timestamp": "19:16:52Z",
-          "source": "Eurasia Review",
+          "title": "金正恩的北京随行人员表明经济和地缘政治是平壤的首要议程 - 《南华早报》",
+          "desc": "金正恩的北京随行人员表明经济和地缘政治是平壤议程的首要议题《南华早报》",
+          "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQNmx1WXBYMWNzYXBLNjQ2U2NwNktYQnpFQkxJVThzMzhaVTliN1dxY0ZoYXZ3OHJWcmZYWms0WGVYRktLczlyYWw0S1lUMGU0VnpPS0dwelZMam50NFl3dHQxd3dhLVdsbFN5Vml6dkhWNGdsd1J6VlpGRTBxai0ycEtfekZ6bEkzMnFaajBaYlpTUUNTXzRCbUpwVTVzVVQ0T2VnazBXbHhpMmh2bkNHZTV3MEFrU3BMQ1hiT2tOQ0s5c2JTYkpsS2dqRDRrVmZIbkNFV3pySmhKZ9IB2gFBVV95cUxQRGhZWU92UGlZV2ZzU1E4WWFfMzMyZ0tLbmVsZGdDVlNtUndxbk9kTzltckFfczBOLTV2NHk4NnNRQUJYcFFIWUtHSzJJeTZTbk9fWmlpOHNkVXdDUDhqVWFaLTJtalRjM2xRQmdZT0dYRV90ZTl3aHNUU043SHowMW1TWXVNcEoyc3JKOEN6UjNva0VwRVB6dGxvUUc3OUg5VVJOUWNpcE5tdW1ZWDVZX19wcWVMRlFTcDBLcWZLUTVGLVlxd3JsRkZIM0x0WmI2eEp5SHltMzRJZw?oc=5",
+          "timestamp": "09:00:16Z",
+          "source": "South China Morning Post",
           "sentiment_score": 0.0
         },
         {
-          "title": "科学讲座：从体积地缘政治到矢量地缘政治：重新思考关键矿产时代的采掘政治 - UNU |联合国大学",
-          "desc": "科学讲座：从体积地缘政治到矢量地缘政治：重新思考关键矿产时代的采掘政治联合国大学",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQRXJUcXhWbkF2Rk1rdDFBWDQ5UFl2Zmk5c09BbkNjenBJdXdCb0xVeFVjM2kyM3pnZ0xDVFBBYmx6OEo2VzJnZHJmUGNWTHBfcnQ3bTFsaUxrNXJtdXVKNDBvZkZGdmlnSWUzNWJxc21SU3NPVlZNVHJCM3R6c04wSGRuLUI2bFdRd005WWJLUFRDWnhIR0hQeDQ5OGZIY2RxZk4yc0lqS1VreU5ZTDhiMWd3?oc=5",
-          "timestamp": "15:54:02Z",
-          "source": "UNU | United Nations University",
+          "title": "宏观混搭：地缘政治、能源和人工智能建设前景 - Seeking Alpha",
+          "desc": "宏观混搭：地缘政治、能源和人工智能建设前景 Seeking Alpha",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPeWltbko1QWVjNVFYNnZBR1YwYVRKeTFqeGJQY3NyanEtRG9OOGJrRTRHNzlLZENIVlNwSVNBd0V4N05aM2kyeXlBbVp0SGpOQzM1c2lwTW03cVphWTQwRF9pbTdmaXJCZHBlaW9vWTc3UndFcWVoSVpZWklXdWMtMnFMbG1uaGtUdnBWck9uQjRuS1U3UEd4bkJXUktGdw?oc=5",
+          "timestamp": "11:00:00Z",
+          "source": "Seeking Alpha",
           "sentiment_score": 0.0
         }
       ]
@@ -209,8 +250,8 @@
   "market_sentiment": [
     {
       "label": "贵金属（黄金/白银）",
-      "value": 0.2,
-      "sentiment": "震荡中性 (评分: 0.2)",
+      "value": 0.1,
+      "sentiment": "震荡中性 (评分: 0.1)",
       "sentiment_type": "neu"
     },
     {
