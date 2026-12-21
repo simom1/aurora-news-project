@@ -1,52 +1,52 @@
 {
   "report_metadata": {
     "version": "2.0",
-    "last_updated": "2026-12-21T06:00:03.495305",
-    "report_date": "2026-12-21",
+    "last_updated": "2026-12-22T06:00:03.705198",
+    "report_date": "2026-12-22",
     "title": "AURORA | 战略情报简报"
   },
   "prices": [
     {
       "name": "黄金 XAU/USD",
-      "price": "3,677.90",
-      "change": "-1.52%",
+      "price": "3,634.50",
+      "change": "-1.18%",
       "up": false
     },
     {
       "name": "白银 XAG/USD",
-      "price": "43.14",
-      "change": "-0.42%",
+      "price": "42.25",
+      "change": "-1.16%",
       "up": false
     },
     {
       "name": "WTI 原油",
-      "price": "80.69",
-      "change": "-1.01%",
-      "up": false
+      "price": "81.86",
+      "change": "+0.75%",
+      "up": true
     },
     {
       "name": "布伦特 Brent",
-      "price": "87.80",
-      "change": "-2.07%",
+      "price": "88.79",
+      "change": "-1.37%",
       "up": false
     },
     {
       "name": "英伟达 NVDA",
-      "price": "141.22",
-      "change": "+2.50%",
+      "price": "141.44",
+      "change": "+0.16%",
       "up": true
     },
     {
       "name": "比特币 BTC",
-      "price": "46,362.02",
-      "change": "-1.46%",
+      "price": "44,867.85",
+      "change": "-3.32%",
       "up": false
     },
     {
       "name": "美元指数 DXY",
-      "price": "106.29",
-      "change": "+0.23%",
-      "up": true
+      "price": "106.18",
+      "change": "-0.10%",
+      "up": false
     }
   ],
   "intelligence_sectors": {
@@ -54,48 +54,48 @@
       "title": "贵金属情报（黄金/白银）",
       "game_theory": {
         "bull_drivers": "地缘政治溢价走高 (中东局势升级)",
-        "bear_drivers": "美元指数强势表现 & 美债实际收益率高企对无息资产形成挤压"
+        "bear_drivers": "美债收益率上升施压黄金"
       },
       "items": [
         {
-          "title": "黄金期货 - 芝商所",
-          "desc": "黄金期货 芝商所集团",
+          "title": "Gold Futures - CME Group",
+          "desc": "Gold Futures&nbsp;&nbsp;CME Group",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
           "timestamp": "21:44:45Z",
           "source": "CME Group",
           "sentiment_score": 0.0
         },
         {
-          "title": "通过黄金和大宗商品增强抵御能力 - 瑞银",
-          "desc": "通过黄金和大宗商品增强抵御能力 瑞银",
+          "title": "Build resilience through gold and commodities - UBS",
+          "desc": "Build resilience through gold and commodities&nbsp;&nbsp;UBS",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPem9GdVFNZ2YzSEF3UXdsWktxMkNhVFR2ZlV6US1lcjJEbmJkUDNRTG9xNlg1TzNuLW9hVUdHbGhfd3VKd3lsZWk0NmkyWU5pa0VCbW9NMjg5c3ctWF9LNGVfUDBnX1VBQTQzdHNmNFNZTmZTeVZBM3l0UXJFVjdfcV8xNjlhSFVwUmRUNWFB?oc=5",
           "timestamp": "13:57:34Z",
           "source": "UBS",
           "sentiment_score": 0.0
         },
         {
-          "title": "独家|黄金即将迎来 2013 年以来最疲软的一年。以下是扭转局面的因素 - 华尔街日报",
-          "desc": "独家|黄金即将迎来 2013 年以来最疲软的一年。以下是扭转局面的因素 华尔街日报",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQc2UzZzM2cWZPelB6WWlpZVlMOGhQMUZMZ0xfMmQ3Rks5cEhZSWRjanhaQ0VQY0VMYmR1WFhKd3ZYRTZEVndjd282dTc1Uk1QSjJEWUZCSVdCbnBWQ29rd0hvZVJOWDRISHpqRlR0Y09JNnFWVHU5NXJhZ1VYLWk3NHFncWtab01NNGJYakFvdFUwcGVSQnJWSUprbmFHOWUxalNXMEd4Z3FRUGdYZy1tMzhLcWMweEh5Vnd0bHNRXzlFQXVONGVKZExHX2NFUXJl?oc=5",
-          "timestamp": "10:30:00Z",
-          "source": "WSJ",
-          "sentiment_score": -0.5
-        },
-        {
-          "title": "extraETF 世界投资组合 50（包含商品和黄金） - extraETF",
-          "desc": "extraETF 世界投资组合 50（包含商品和黄金） extraETF",
-          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbDNCYWpMUGtBbVNTRDJwOTM1bGROZ1FMMzZ5N0tUd3d6QTNZX09MeDcwMkpnaHdzZzRPMzBOV29zMGdjNG1XVXAxSElJaGhsY0FGV1BGU3lhcHNraHc2LURUVUU5ODMyMHA3Z3hiZndrc3pobE5hcGVCa181aXYzUEV6enk?oc=5",
-          "timestamp": "15:47:12Z",
-          "source": "extraETF",
+          "title": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide - investingLive",
+          "desc": "Gold, copper and power: 3 commodity calls from Goldman's desk as AI and the Fed collide&nbsp;&nbsp;investingLive",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNOUdUSDJlUmZacmg2TGRHazdhREVqSEw1cExGbHBudzlaTE1ZaGM5MFYyZDhScW9LRTE1Q24zaDBIYnJwYk9waEJ2bHh1QkxKTFJFOUFOcVdxckpfRHJXempkdXFwZFVHZDZwWVQ5SVgyaVpicFdyTUU1Q1pralJNQ0pjRXpWcWQtTXNtdVFyWGNSZklCaGNWQUI4S2l0c1dEa3RPeU9PRkZQZnBhWjJndlRsbmRGcXVGQVJnSWRHNFFKQQ?oc=5",
+          "timestamp": "04:00:09Z",
+          "source": "investingLive",
           "sentiment_score": 0.0
         },
         {
-          "title": "美元的飙升是否为下一次大宗商品上涨奠定了基础？ - 黄金经纪人",
-          "desc": "美元的飙升是否为下一次大宗商品上涨奠定了基础？  黄金经纪商",
-          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZ1QxWGZld0hvYmYxX2kzWTh2UWFacjBJMHBTckZXV2RmY2lhdTNmMHZDV0pxSDVKclNNWE5CMEtWWEFYM2gxbmdveFlUMDYwbjRwNGQwSnI1WllIdEdta3pWOVZFX3g2TnRxYzY5cDF4UjlyVVB0TzRCSzVrd0pYQw?oc=5",
-          "timestamp": "06:01:43Z",
-          "source": "GoldBroker",
-          "sentiment_score": 1.0
+          "title": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook - Forex.com",
+          "desc": "DXY, EUR/USD, GBP/USD, USD/CAD, Gold Weekly Technical Outlook&nbsp;&nbsp;Forex.com",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcGU4bHd0ODQyVlVMalU4YmdfTEJyTm96bFlBVWh0ZVcwV2VTR3pqWkJUeF9wWHhRVTM1dU5xZHlCTnd2WmF0dlNlemhpczhnMURWRWdJU1pLd0tyZVhOeGJrbEd4ek5jLWQ2RmpnT3RodHEtZExQWHF4Q19XRVl4NVlWMUJhdUNINXVpVFZHRGVCeTltLTNOWUNZcjk2YVMtY1dpVnppU2VOU29ULXF5X2hB?oc=5",
+          "timestamp": "18:32:41Z",
+          "source": "Forex.com",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake. - Yahoo Finance",
+          "desc": "He Moved Half His IRA Into Gold at 66. The Allocation, Not the Gold Price, Was the Mistake.&nbsp;&nbsp;Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxON0ZLUXhWMHB5OHBTOU5QeWg5WUtTODB5cUhZSWk3YWZ1TDBmaHE3MGZJWk5nUTNJN1E3U0dOcmFFejRha2NrWFlaQ193MXRZLU5DdVlCbnNaTXpMeUVDM0pxN0IxY3dsZXVOcHQ2Z21ic0xxNEJWX29vaWE4bUdDdG56LWZ1SXNFaE9SRk1LVGE1R21UYV9N?oc=5",
+          "timestamp": "15:00:51Z",
+          "source": "Yahoo Finance",
+          "sentiment_score": 0.0
         }
       ]
     },
@@ -107,43 +107,43 @@
       },
       "items": [
         {
-          "title": "伊朗下令关闭全国政府办公室以节省能源 - 伊朗国际",
-          "desc": "伊朗下令关闭全国政府办公室以节约能源 伊朗国际",
+          "title": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output - Reuters",
+          "desc": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output&nbsp;&nbsp;Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPamVKWXZBNmdobm9qMXczdnUtRVBqM3g3R2paZUVpZnhZLWdpLWdCcVpxTzVtLWlPYjB2OE1PdGFqREZ0cE01QVJ2UjNHNXZ0NEN3VlVXQi1DdEN4aU94TmFoOHlYak5BcmZiUnQtbmlmTUV6bS1sSk9tVWZPZnZySDFqUUdhdUZiT2xsclFhRHpkRDlIb0FkeUN2N1BHRm1HWm9mVGZfQmYtWVd2Zm1ZUk9jMGRRbFZCMnB1RlRQclRJYmhkNWpUZA?oc=5",
+          "timestamp": "11:11:00Z",
+          "source": "Reuters",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Pakistan's Solar Boom Is Shielding It From the Hormuz Crisis - Crude Oil Prices Today | OilPrice.com",
+          "desc": "Pakistan's Solar Boom Is Shielding It From the Hormuz Crisis&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
+          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnY5VnExNHoyWm1aVWExdGZHdm1hTng2dlQwbzlraWF1WmhpMVFNSDNGOWhGX1BVV0NqdTk1UnUtVmRBWVFSZnRmWV9QbFptdzZ3UnhQVV9hQWFZU2FVU3FfdGpwRzlUaXZ6NlJnaW1RUzc4MUxKQnNmVElZa0VuaGE3dmpQejVicmlDNG9oREpKMGFrXzJaQ0M0bnN1Wk9RTWNKeXhFLTcwSnM2N3BqV3RORTZKSlFk0gG-AUFVX3lxTE5Ld3FuTjJFNExmUlVzZjhfZC1EYVNTLVhPTURYQjRpbEp4TE1TNFBqYzVLZm95bmJJSUF3YjR5RXFYdHh3ejVKcUtIVUh6S0tKUFFNa3U1dG5IWUVBTnhCUnRDeVEyUS01MWhlYjQ2akZ3WE9iTlUtc01JLVhXOFktOXJHY3ZkV2sxSXZQWHdWcjdtb2k0WEFhYm45RnkxUkF1ZFl6M0xjV0lvUEdEZWs1R29GNlNwNkpua0xQS2c?oc=5",
+          "timestamp": "16:00:00Z",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Oil’s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 — BDCO, CNEY, ECO Are Among The Standouts - Yahoo Finance",
+          "desc": "Oil’s 2026 Rally Left Nuclear, Renewable Stocks Behind In 2026 — BDCO, CNEY, ECO Are Among The Standouts&nbsp;&nbsp;Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYy1DVWZ4MThPUXhVWER3dXRWQzhsckhyRWx0bEVPNTFqQzZRU3EtOHVzVjNYWlc1Z1llZ1F6TGhLTlI4R19VV3A5RTQ0ZEo0RnBsaVR2QUZkNS1IcGMwM05iT19kX3ZJUDZMQTZwVWlRM0VhZENYOEx0MVFPTWNCdlBYalQtYld6WHFYRg?oc=5",
+          "timestamp": "07:42:00Z",
+          "source": "Yahoo Finance",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Iran orders nationwide closure of government offices to save energy - Iran International",
+          "desc": "Iran orders nationwide closure of government offices to save energy&nbsp;&nbsp;Iran International",
           "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE0zTlpSZ2tHMnRWWWtmRGU2TlJPanNTanN1QXBqMmNic0ZpOGpHSTJ2TkRVMjBzR1I1YjhGWDZSWWhBZmRLZkFhVXBhZTdRR0k4LXc?oc=5",
           "timestamp": "12:36:27Z",
           "source": "Iran International",
           "sentiment_score": 0.0
         },
         {
-          "title": "提问者关于能源未来的令人不安的真相 - 今日原油价格 |石油价格网",
-          "desc": "提问者关于能源未来的令人不安的真相 当今原油价格 |石油价格网",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZjNyWmhLM0JVbm1XVG1SR2FXejhfZWtqcFVTeFJ0TTFOZUNGWDVkRnU0Xy1yY0ZoZ0doaDhTWHpxR28tOVRvRWgxZ2RhOWRoUHpoanpNelZZZjBmaXlrdVRWTmNEbDNFQlFBUGNkTVpzNlVDNW5ManNIMjcwZC1WMUJzQ25FazNhVkZBQ3RMRlJzb1AtZmJRd0dqOVo1VEJfeFlON3lRb2hQQzdFT3daZmJMSdIBuAFBVV95cUxNM2I3U1RXZEhuQzJQTHlua3JvYnA3QWFYR01HV0VkMEpDdmxvZGFVS3FMUzIxamlqNmtFeWJDYmtpVndEcTA2YjdWcnRxMGdxUUFYTFRIc0s5Z1NqZDF1eURHWEstMFkxSXF2TlNHY2RrTXd4d3FuX2dkQmZBekl3bHNFM0JGYkp6TmxJdncxSktYWVFtMk1FUVJOYjVIeWVERWZya0JuakR0eVZ3LWNvVGdZLTNpTXd5?oc=5",
-          "timestamp": "20:00:00Z",
-          "source": "Crude Oil Prices Today | OilPrice.com",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "截至 2026 年 12 月 18 日的当前油价 - 财富",
-          "desc": "截至 2026 年 12 月 18 日的当前油价",
+          "title": "Current price of oil as of December 18, 2026 - Fortune",
+          "desc": "Current price of oil as of December 18, 2026&nbsp;&nbsp;Fortune",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE43eGdqUDVkZmpfZmUwR1VTdlhVUEVKZmVoZzd4MFBvaDA2WFhuYU4yNHFzeGZ5MlRRNlZVdm5oNWtrcGw0MUd6RjdYakxNamllWFp2OUZmZDNsbTRjcVVFMVl3?oc=5",
-          "timestamp": "12:05:32Z",
+          "timestamp": "12:00:00Z",
           "source": "Fortune",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "能源部长表示，美国正在就将石油运往中国进行提炼进行初步谈判 - 路透中文网",
-          "desc": "能源部长表示，美国正在就将石油运往中国进行提炼进行初步谈判 - 路透中文网",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hCM3FCR0VCbkdvWTBDbkNqUkVJMURLM1JSTU5peGt2ZjR0MXUtZWJyZHVaQW5VTE9uLWdNNGc0S1ZZQkVRel9pSnFQYkdnSkZUSjdYS3lfSUt1d1NObnIxQVU0X3dRMDAwa2tFMHJxVFctSjl4b1UyQkxwQ1dTbjM2NzNPVnZsZnN1Y3pBR3hhcy14aDhmcWtjb3hDY2hZLVlqbm1admJUNTFlRk1WbFF3?oc=5",
-          "timestamp": "21:38:33Z",
-          "source": "Reuters",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "伊朗新任石油部长哈米德·博瓦尔德是谁？ - 半岛电视台",
-          "desc": "伊朗新任石油部长哈米德·博瓦尔德是谁？  半岛电视台",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQV1hMU1ROWm5YVXc5eGU0SVJSQUJiYV9FbS1JQnRWSHJYdnEwbE5iZE4wRVlLNzVFVVV6bXkzM283N2hrOE4yOXBwRVpKYlVzYU5CRWlIMl9LZ0dfLWRxQlhCUHh2TzBsUlZ0algxN3NxbWRlTF9jal9ROExNdzRySmMwNHhsRVpLN29OYtIBkgFBVV95cUxOX1FRWVlBcUEtbVlSSkNnVTF1QzNxMmpfcGlTYW1xcHhGRldMSThYRDJtRE05VW45dFhHU3ZDd3RUVHZwS3NHeEhJakpVbnl3dk5XZ1VKbjc1TDZlZElfSWZ6eGJ4aWZ0OWM3V1ZIenJ4Z3ZIdTVGNGJNcWF5UXF4VlBxeFpPQ1ZNZ2J6V3RmNldNUQ?oc=5",
-          "timestamp": "20:28:58Z",
-          "source": "Al Jazeera",
           "sentiment_score": 0.0
         }
       ]
@@ -151,48 +151,48 @@
     "ai_tech": {
       "title": "AI & 前沿科技",
       "game_theory": {
-        "bull_drivers": "AI 基础设施建设高景气持续，芯片供应依然短缺",
+        "bull_drivers": "生成式 AI 及大模型生态商业化落地加速",
         "bear_drivers": "算力能耗制约 & 估值回调压力"
       },
       "items": [
         {
-          "title": "年轻人担心人工智能会抢走他们的工作。越来越多的证据表明他们是对的 - 路透社",
-          "desc": "年轻人担心人工智能会抢走他们的工作。越来越多的证据表明他们是对的 路透社",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5",
-          "timestamp": "09:48:09Z",
-          "source": "Reuters",
+          "title": "OpenAI Halts Experimental AI After Agents Pursue Own Goals - Bloomberg.com",
+          "desc": "OpenAI Halts Experimental AI After Agents Pursue Own Goals&nbsp;&nbsp;Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaF9Id0F1cHVlTHIyZ1lGR2RxNFFQX0pXOVNBWXdmdzNsX1QteUNmSEdQdnpTajRheWZ6Smd6d3ppMEQ0V3BDRFFGelVENmFBcG4yQUtlNXByWjdOR2Y5QkxwN2JXUkpPdmVoNWxub1duWm9iZG4tRmFTSFF6RUU3MW5Bai1ZbXdlTWZnUkFUUDVlUmdDdTNRRmxLcEhUUWswd1dhMlZqc0d1eFhBclV4aHNmT1NlZw?oc=5",
+          "timestamp": "01:17:00Z",
+          "source": "Bloomberg.com",
           "sentiment_score": 0.0
         },
         {
-          "title": "为什么全世界都在争夺人工智能芯片？ - 半岛电视台",
-          "desc": "为什么全世界都在争夺人工智能芯片？  半岛电视台",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ0FibFZKdUFkOEc5RU13eUdHR1Awd3dPeENPdUhQWXlOOF9wVXVrMjg0bGkydlRaRjNzQWpsYi1ZcEh1ZVdpaW90aWRDR2ZjaUxVbmVwZUxDb2w3UGRHZnJZcU05cW9DVzU3SW9GSzBVUm9MSjZDd3VTZkhhYlk0bWRZZXdzN2htTWdyR9IBkgFBVV95cUxPR3JLc3dRR1dHNWpoNEhESWdJZllfbURTUUloMVI1Mkk2QXhSYS1LTDdmelV4Nkp3QUs3YWRWRmFCcWFSMzUxM09mMU9nSnVBdXlfZW1WWGp5c2NNZ3BjNkg1eTNCRjZtZm9sRHh3TlF5Zm1HaWVZODQ5V09sZEowOTI5Z3RVanlnS05Oc0gwNll3QQ?oc=5",
-          "timestamp": "11:37:45Z",
-          "source": "Al Jazeera",
+          "title": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology - The New York Times",
+          "desc": "A.I. Bulls Are Unfazed by Calls to Rein In the Technology&nbsp;&nbsp;The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQOW9COHRIcjByekE4Nm9uRGRzNkpVOHhTV0kxNm1YTDhDd3FkNTh0ZkZKQzVHLXAtVzFsMndGejZQWDdZZllGYnZPRGhiXzhfVmFoNkxSczMwTmkwcm5NclRhYWhfLVFIR3oyOTJnWks4bjQ3QnBWMzJYMld2cHZiSU9td1FwRWw0OUpkejJVTQ?oc=5",
+          "timestamp": "13:18:07Z",
+          "source": "The New York Times",
           "sentiment_score": 0.0
         },
         {
-          "title": "微软纳德拉敦促为网络防御者提供廉价的人工智能访问 - 彭博社",
-          "desc": "微软纳德拉敦促网络防御者以廉价的方式访问人工智能 彭博社",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcnFpeWVMVUxSTU04Y2pDbmRJOHFlX3NSRWNINlB5aVZQUTAyUUVYR0lVWWkxU0ViRE81cmthRGVIYmp2N0JESmVMaTlmVDFtVi1TVjYzZkNfc25BbXJrTVdKbklBbnl0d3I1MHp2RDREMDRhemRmNzdrS3dQMzdZN0VteUZWYzBmbGtMVVZOVXFGZTV4eks2R3JzZEhaQXd5OGxld1cyTnpUM3diNHFjOEhB?oc=5",
-          "timestamp": "18:46:35Z",
-          "source": "Bloomberg",
+          "title": "Act now to avoid an AI sudden stop to the economy - Financial Times",
+          "desc": "Act now to avoid an AI sudden stop to the economy&nbsp;&nbsp;Financial Times",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRGtDME9SVGFsYXVoRlU2WmxFb2VKZWlLbVRCa3dseFBmLVc0U1NxdGtna0JKNXJUemlueHh0TENyY1NRUjlydmV3NzI0cWNJRzRLam1IelgyX29zb1ZLSVlFZjExY0dHc1lLQVNRYUxPcVdBaGJaUDJpNTJVMkRlYmNXek0?oc=5",
+          "timestamp": "05:00:42Z",
+          "source": "Financial Times",
           "sentiment_score": 0.0
         },
         {
-          "title": "谷歌人工智能首席研究员辞职，警告“人工智能切尔诺贝利”并呼吁放慢速度 - 卫报",
-          "desc": "谷歌人工智能首席研究员辞职，警告“人工智能切尔诺贝利”并呼吁放慢速度",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
-          "timestamp": "19:37:00Z",
-          "source": "The Guardian",
+          "title": "Most Americans fear AI will cause a major crisis in the next year, poll finds - The Washington Post",
+          "desc": "Most Americans fear AI will cause a major crisis in the next year, poll finds&nbsp;&nbsp;The Washington Post",
+          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONjhucWNWM0N1N3N4OW04ci0za3lSdVozOUxEdXpCRk14dXRzSm0waE8zU2NXMVV3OEpMSEt5RFU2X19zaWZncDZtV1h0UWU3eEMweV9ERk8zcDJrb0NRWnQ4TWZTTE5KdmozcFpycERiMUMtWlFsVVNndDlTdDgybHpTVzR0SmZSWDJJdUVrd3MxbmtWcWFleFhIRUhvekFvZ3VFVk1ubzBtN2lacExQcEJBMnI5Yms?oc=5",
+          "timestamp": "19:00:00Z",
+          "source": "The Washington Post",
           "sentiment_score": 0.0
         },
         {
-          "title": "另一位谷歌首席工程师辞职，警告人工智能“发展得太快” - CBC",
-          "desc": "另一位 Google 首席工程师辞职，警告人工智能“发展得太快” CBC",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVnZ3Q1RiS0tCeXBvLUpqZ19IZjhDN2IyeHpyVjJqUGFVaUZWakNFUjVzOW9HZVNLWjVGTE1HWlkxX0YxOVFWcF8wVXRvYm42VUdra1pycDNCd1FBcGlwWHlWZXVtMDM0NHE2RUZfX0pXX2ZEYkhxaGJzVUpsSzUxcUFFLWg4VU0?oc=5",
-          "timestamp": "17:10:24Z",
-          "source": "CBC",
+          "title": "OpenAI halts experiment as agents plan virtual group wedding - DW.com",
+          "desc": "OpenAI halts experiment as agents plan virtual group wedding&nbsp;&nbsp;DW.com",
+          "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQd0pJekdVXzV2cWlRbUVpWklIZXVjbDBvM3puWDFoRUpJOGVQYWVIcGVDMjNFSjNqVzZoMzFRN3EtXzZJbkk0aWdfWDNIRHR5YWJKR1dPLUxHYlZ6S2VEWmUwRm1JWDNDaXhNRzkyWThsVk9pbGozajE1R0ZQMDFlWE11dEtsUdIBhgFBVV95cUxNMmE3ZlN1a1EyN091U2ZGTmttTmVXUHlydDJ4S2hQeWdyNUFRTzh1bTFHLWdXeEEzZVNxeWFvUHNaNVptWm1qSnJES2h6eEh1NDM5NVRhMS11SnVYQkNhRmZSbldVRm1rMjNLeDhaUGNBNHVXeXhUNzRaeVMtMHg1bDZTWmNtZw?oc=5",
+          "timestamp": "06:13:14Z",
+          "source": "DW.com",
           "sentiment_score": 0.0
         }
       ]
@@ -203,55 +203,14 @@
         "bull_drivers": "多极化国际秩序加速建立，避险流动资金重组",
         "bear_drivers": "贸易保护主义风险上升导致全球供应链受阻"
       },
-      "items": [
-        {
-          "title": "下一届亚洲伟大运动会：地缘政治、气候、人类命运 - 《亚洲时报》",
-          "desc": "下一场亚洲伟大运动会：地缘政治、气候、人类命运 亚洲时报",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUkRlUVRXTjRnUmNDTVZkWkdqYm93dUJsd1lVOGFiZzgwWG5Wc0pUWkZkX0k3ZmhJX3hhY2RVaUFlNkFIbzh3cnQzQXN4eXFGakFtSEcwano4V1FnSEJfYURwWUtwSnc0Zl9RbUl4NVd3LThncmVNMjNrOGZsQkZpaG5GY1FJNGNlc3dpTzdabjVIMWo1RVRN?oc=5",
-          "timestamp": "22:42:00Z",
-          "source": "Asia Times",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "定义 2026 年世界的 12 条名言 - Deseret News",
-          "desc": "定义 2026 年世界的 12 条名言 沙漠新闻",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxONGV4V1h6V3o4WDBwSXZkS0h5S0EzUWNQUlNiRXZlUV9wdEFIQjVyQzMzY01Vc3ZZZFdibFJVRDJDa2ZzblpjQ0dLYXg3ZUxlTG5rVk5UcGhXRG9xUlFETDUwRXRDU0Q1WnBkNHJPMmhmWndCblNGczhxN00za1dnNEstNFluRVkyeGc?oc=5",
-          "timestamp": "07:01:00Z",
-          "source": "Deseret News",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "中国再度推动将地缘政治动荡转化为人民币升值的背后 - 路透中文网",
-          "desc": "中国再次推动将地缘政治动荡转化为人民币升值的背后 路透",
-          "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPeGp4STNKSkVmNWU4M05ob1NPVmN0eW52U3JXSDhOZWNGRzh6VFBKX0VxMHRYVThaZnpMN0NKdkRKTTJMcmZpWDJsZTA5ZjRHTVA0Um5qNEZiRURVMUdkVUdNdDk5Z0F4ZUFKRkI0b0JXbWVHcGZ3cmtPaHp0ZTBaOFlvS0dfZHA3bEpZWmRYakZhWVQ3aFJTY25xMG5ZTC1CUlhpUzF5U3EyRTUxbXduQmdEak1QdDVhZHlRNmdB?oc=5",
-          "timestamp": "03:39:35Z",
-          "source": "Reuters",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "喜马拉雅粉红盐的岩石地缘政治 - 经济学人",
-          "desc": "喜马拉雅粉红盐的岩石地缘政治经济学人",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOejAzai11S3dXWU1ERThNclp0TU9uVzNxZzJmZHVYc3JWQjZiWmppVE9feW5KVjg3QVo4NmlsMS1IN3JnM1d2dFlJY1R3WTVaazMyTVYxbE5hNl9jeDd5a2tQREU1OWNqV0VzR3Nremd2TGxmVm1BbFhybXNES25iQl9zNE1XUm5TMmhJZ3Z3SkhjZ2Fqc1JfUkZ1M29DRWxrc3ZTa3NDSnFVazI4cUw1bUJ3?oc=5",
-          "timestamp": "15:42:16Z",
-          "source": "The Economist",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "地缘政治情景规划和战略远见 - 世界经济论坛",
-          "desc": "地缘政治情景规划和战略远见 世界经济论坛",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUDJPWEFpb3RwSDNJSC1Ub2Y1NHh0RVFBZThvSWMwS3BMNFUtZldjWVZTbFdrdF9sZ0VBMlZESm9idkFadEh3d0E4WUctS01qRnAyMzJkYmdfMHJhT1RGWEVVOGFSZUc2a05aNjZtUjdXcmlVNWVZNWRHckQ4dm5CcGFCSlR0dEFQREVfSzVnZVJFQV9wcjB6UzVHYnlpVVdfSnJqVEQ3VWZyRjRQVXc?oc=5",
-          "timestamp": "10:26:21Z",
-          "source": "World Economic Forum",
-          "sentiment_score": 0.0
-        }
-      ]
+      "items": []
     }
   },
   "market_sentiment": [
     {
       "label": "贵金属（黄金/白银）",
-      "value": 0.1,
-      "sentiment": "震荡中性 (评分: 0.1)",
+      "value": 0.0,
+      "sentiment": "震荡中性 (评分: 0.0)",
       "sentiment_type": "neu"
     },
     {
