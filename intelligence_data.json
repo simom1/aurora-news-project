@@ -1,52 +1,52 @@
 {
   "report_metadata": {
     "version": "2.0",
-    "last_updated": "2026-12-24T06:00:03.530761",
-    "report_date": "2026-12-24",
+    "last_updated": "2026-12-25T06:00:03.547457",
+    "report_date": "2026-12-25",
     "title": "AURORA | 战略情报简报"
   },
   "prices": [
     {
       "name": "黄金 XAU/USD",
-      "price": "3,638.50",
-      "change": "+0.86%",
+      "price": "3,646.70",
+      "change": "+0.78%",
       "up": true
     },
     {
       "name": "白银 XAG/USD",
-      "price": "42.24",
-      "change": "+3.07%",
+      "price": "42.75",
+      "change": "+3.12%",
       "up": true
     },
     {
       "name": "WTI 原油",
-      "price": "81.27",
-      "change": "-3.64%",
+      "price": "80.93",
+      "change": "-0.44%",
       "up": false
     },
     {
       "name": "布伦特 Brent",
-      "price": "88.40",
-      "change": "-5.86%",
+      "price": "88.22",
+      "change": "-2.68%",
       "up": false
     },
     {
       "name": "英伟达 NVDA",
-      "price": "140.81",
-      "change": "-0.45%",
-      "up": false
+      "price": "141.83",
+      "change": "+0.72%",
+      "up": true
     },
     {
       "name": "比特币 BTC",
-      "price": "46,903.09",
-      "change": "-2.25%",
-      "up": false
+      "price": "48,565.47",
+      "change": "+3.33%",
+      "up": true
     },
     {
       "name": "美元指数 DXY",
-      "price": "106.34",
-      "change": "+0.17%",
-      "up": true
+      "price": "106.06",
+      "change": "-0.29%",
+      "up": false
     }
   ],
   "intelligence_sectors": {
@@ -58,20 +58,12 @@
       },
       "items": [
         {
-          "title": "通过黄金和大宗商品增强抵御能力 - 瑞银",
-          "desc": "通过黄金和大宗商品增强抵御能力 瑞银",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPem9GdVFNZ2YzSEF3UXdsWktxMkNhVFR2ZlV6US1lcjJEbmJkUDNRTG9xNlg1TzNuLW9hVUdHbGhfd3VKd3lsZWk0NmkyWU5pa0VCbW9NMjg5c3ctWF9LNGVfUDBnX1VBQTQzdHNmNFNZTmZTeVZBM3l0UXJFVjdfcV8xNjlhSFVwUmRUNWFB?oc=5",
-          "timestamp": "13:57:34Z",
-          "source": "UBS",
+          "title": "12 月 25 日星期五无贵金属市场报告 - 路透",
+          "desc": "12 月 25 日星期五无贵金属市场报告 路透",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
+          "timestamp": "20:36:58Z",
+          "source": "Reuters",
           "sentiment_score": 0.0
-        },
-        {
-          "title": "油价连续五天上涨，黄金保持稳定 - 纳斯达克",
-          "desc": "随着油价连续五天上涨，黄金保持稳定",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNY2dXa01mN2o2MC12RVdxcjNCYUl2QWRldVVad2RDS2lfc3hfMzNrOUVqOWRZTFBqc05weTdOVjFxMzg2Yk5EUlp0ODlsdEVvT0FrZlVKVmw4ZlF2NWpwMmZuQUo2SFQyQ2xlSkF3RTdWZVRyQmJic05Nc2dKVmQxQjEwbFV2cnM?oc=5",
-          "timestamp": "10:00:00Z",
-          "source": "Nasdaq",
-          "sentiment_score": 0.5
         },
         {
           "title": "AHMAD FX 公布黄金市场分析 - 雅虎财经",
@@ -82,19 +74,27 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "黄金有望迎来2013年以来最糟糕的一年，并且是四年来首次年度下跌 - 英国卫报",
-          "desc": "黄金有望迎来 2013 年以来最糟糕的一年，也是四年来首次年度下跌",
-          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZGxjMTJJZWRxM200ZmVGMjNfdXZhWGYwNy1zQmpJbmZNSklZQ3JYR3Nkd185bnZueXppTU1FMW5Kd04xVHBoZVBUaWRFVlVGdUt2ZWZRVDR6aGs3eGh2VnNpYXp1N0ZzcmdRT2tQbW1uR0wzblBUX1BWMGtDTEdZb21BTlAwRWUyZER2YmxQc1Vzb3I3VTRhMnRWX1hZU3F1cmgzY3lKS09xa2ZuekFYSDNFekNncnBuN2VOcjlfRQ?oc=5",
-          "timestamp": "12:00:00Z",
-          "source": "The Guardian",
+          "title": "TradingView 上的 CNBC TV18 新闻，2026 年 12 月 23 日 — cnbctv:ef67af935094b:0 - TradingView",
+          "desc": "TradingView 上的 CNBC TV18 新闻，2026 年 12 月 23 日 — cnbctv:ef67af935094b:0  TradingView",
+          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12MzJuZ0JhUnVtWnpmUlpWVmlkOVpLWjY0dV9YeWozR215ekxEZEtrZkdYWlhtQ0ZVRTY3QllWNDFfUHFQOWxjMUlMODJaU1Z2ZDRJaVB2b1FxMnc5a0h5UEgtcnZJQTQ?oc=5",
+          "timestamp": "07:18:00Z",
+          "source": "TradingView",
           "sentiment_score": 0.0
         },
         {
-          "title": "3 股力量有望在 2027 年捧起黄金，但首先要面临 3 个障碍 - BeInCrypto",
-          "desc": "2027 年黄金将有 3 种力量提升，但首先要面临 3 个障碍 BeInCrypto",
-          "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5PZmRkRVhYVDRFb2pBcHJDcTV4bzRVbjZPdUozVzd1QW1Ec1ZQci1HMk9nNDBVdW5SaF9kYU1OdUNVUVNxZUViMHVkUzRfRTlIVThiTjhpcGtPQmFjU2pQR0VFNWotTmRRZ3c?oc=5",
-          "timestamp": "12:00:00Z",
-          "source": "BeInCrypto",
+          "title": "今日黄金图表：买家搅动锅底，但我们能在多大程度上相信平安夜的反弹？ - 投资直播",
+          "desc": "今日黄金图表：买家搅动锅底，但我们能在多大程度上相信平安夜的反弹？  投资直播",
+          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1J5dm9mNlBvektPSEpVeC13VFR2Yzh2bzJaaVhCUklBZHNpbE1rMnNUS3V6NVNqaVQyYkVwQk9nX0FkdjVNNVZMV2RvLUc5aDBJOEtRcEpLS0I0YXloRVd2M0FaSTM0bFlXMVRVdU1HUmNXbkpyUnVEY1pGQmpTZWMtS0FvREdjZ3pFNGF6Sm5lVU1ZVTViWEZwQ0xTQXFWVHA5WWFPMFBfNkpJQkdRZnAxSVQ4VFFiYnZkRkFiUDg3aDBoT01rQ2RKMzg?oc=5",
+          "timestamp": "06:46:20Z",
+          "source": "investingLive",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "金矿股票可以支付退休人员的账单吗？ - 雅虎财经",
+          "desc": "金矿股票可以支付退休人员的账单吗？  雅虎财经",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUzd5NFZET0ZlLXREaDFYeUpGM2xfN3RsdDlPQzM1VjluT29Yem5TY3hoQVgteDhTUlhYaHd4eGtsZzR5WldRMGR1aHFITGhjUV9QUGo5Wmx2Q0FwcVQ3NDBRaVRMY2RyRWpsNHpBYU9KUTc4bkhna3E4Q2NOZ09YS0dUZkw5U3FyTGVwQXA4REN1blVDZElCalVEMHYxNnN3?oc=5",
+          "timestamp": "15:00:52Z",
+          "source": "Yahoo Finance",
           "sentiment_score": 0.0
         }
       ]
@@ -107,6 +107,14 @@
       },
       "items": [
         {
+          "title": "假期周末前石油期货收盘涨跌互现 - 华尔街日报",
+          "desc": "假期周末前石油期货收盘涨跌互现《华尔街日报》",
+          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEtnTTVPWGZ6M05XbndwUXlOeHlPRDNtTEFuN0d2bGNvcU5pX2tOdGVTWVczc3ZKdFZHbTVkd2NYRk5SdkNFQ0U1YkgtSUNFYzljWU1RS1ZzSmFTMUtLcE80X3lfbG5VSkZYM0ZMWkkwTzM5TjhISjV3Q0Z6SVV5WEJ0UTdIM3pSdVRLQWw1VVRFWUdmSjlnTGZ0ZW8wZ0c1cWRUN0pn?oc=5",
+          "timestamp": "19:26:32Z",
+          "source": "WSJ",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "截至 2026 年 12 月 23 日的当前油价 - 财富",
           "desc": "截至 2026 年 12 月 23 日的当前油价",
           "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVlhObXd5Ykl4NFdGQ1BSUEpucVltbkJ1MFVfZjZJU2lfSkZJUGRCSk0ySzFrN0ZzV3dSNk1WV1pkdXJwa1JVQmdrQkdYQXBPcWlHbzRsYnVyRG82b3BzZmdB?oc=5",
@@ -115,35 +123,27 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "美国原油供应周度增加 - 华尔街日报",
-          "desc": "美国原油供应每周增加 华尔街日报",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5",
-          "timestamp": "16:18:00Z",
-          "source": "WSJ",
+          "title": "EIA显示美国石油库存恢复攀升——今日原油价格|石油价格网",
+          "desc": "EIA 显示美国石油库存今日恢复攀升 | 原油价格石油价格网",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDRPX1o2TWlzR0JKV3NGOE5DclZfMk5fMFhfWnRCVWR3ZFVkb3pPLTNHYkdrTG5xZUE0YmplTi1HS2ZiMVNRSHlaMjYyMVphemk3MEZLTTFlVDBKN05KVlBLWFVpV2ZpMXFzdU00V1l5dEd0RC1ka3ZuazVKbG5tWVhuZGJkSE5mdkN6VGtyMDg1cWRoc1RaZGlOMTfSAaIBQVVfeXFMTmgyQk51S2NKX2dHYWtHRWhYS0laRm1rdjVqS0czRi1LS3Z6SldRZ0hjQVVzUTdneFFWc1BhWHJiNWFsM1ZnSTBUMVpfQXpMdEdMWkdmSkxmZGVRQXpGYmU2bFZHYlFoZGZVbTB2WG5oWElqeTUtUkw4TE95bEtsWXYyRjBoMDhuNExzZjN1OWVqUWV5ckZJX0hCanJVc0Y3ZmRR?oc=5",
+          "timestamp": "17:05:00Z",
+          "source": "Crude Oil Prices Today | OilPrice.com",
           "sentiment_score": 0.0
         },
         {
-          "title": "数据显示沙特10月份原油出口创八个月新高 - 路透中文网",
-          "desc": "数据显示，沙特十月份原油出口创八个月新高 - 路透中文网",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5",
-          "timestamp": "15:09:00Z",
+          "title": "尽管价格飙升，俄罗斯石油和天然气收入仍创六年新低 - 路透中文网",
+          "desc": "尽管价格飙升，俄罗斯石油和天然气收入仍创六年新低 路透",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5",
+          "timestamp": "14:43:12Z",
           "source": "Reuters",
           "sentiment_score": 0.5
         },
         {
-          "title": "“一次中断”：石油供应充足，但成品油市场可能再次收紧 - Marketplace.org",
-          "desc": "“一次中断”：石油供应充足，但成品油市场可能再次收紧 Marketplace.org",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQRVkwR3QtUF9VZkxSU2lmdV90UHJSaHUxMS00TUVmQ2pibEwzVzI1b3dXSlQwcEZFTkozOU1ZUzhBSjBwd0RlbXI2WFNXMDJZRzZpbEhCUTdGUWJ1OUZhWm44ZGdtYWpUU29Pa1NWb3c4YnhaM2FHMkFhVk5uYVJrS1lFUzI2UFRXbm5KUWpkazQwUjlOU3N5bUNnQ0E3VEVUNFNEY21Ba2NzUQ?oc=5",
-          "timestamp": "22:05:46Z",
-          "source": "Marketplace.org",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "IEA 负责人警告伊朗战争将重塑全球能源 25 年 - 今日原油价格石油价格网",
-          "desc": "IEA 负责人警告伊朗战争将在 25 年内重塑全球能源石油价格网",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQNzFQWGQ4THU1SzVFaTVJdXdCck94ZDBZeVJfRTVJRklWT2hJd0VvQ2huRGFibXkyZExFQnVSZjlGU3JFQ3NKWUM0bmN2NUd3RXg1eHV2bDB6TzZvU3RYRzRGYndZVi1PNjFSM3NxQlRud1FyaVVhN0hXdnlzYjJlRzJMSFJqNlZ5SE9aRE16RXR6ZFVtUU40Y2VmcmxtYm1tXzNnYWZqV1lRZ0N1ZENoSWRNXzN1ZlVISE9idNIBwgFBVV95cUxOd0M5LTRpc0MtbDNBLVktajFDVDZFM2VvQUd1SE0tZFFBbTlKRF9XenUwbHJuV3BhdzJ1Rkgyc2tjamoyR093Q3IyS3h6MnpaNnBfbC0xUlhwVjlwYUVPQ2hGSTJBS1hDVjNMWjNNOWdNekFFV1dvdms5TjJoN1UxdFFIYXZUcm15enFLY0YybXNSdHJRMDF1cTlHRDZkU2hRdUxwcWZoZHRORWpfWDEwNGxrODFvNk8zcWY4UG9WOHo2dw?oc=5",
-          "timestamp": "08:40:00Z",
-          "source": "Crude Oil Prices Today | OilPrice.com",
+          "title": "一场能源大战即将来临。判断谁获胜的 7 种方法 - Bloomberg.com",
+          "desc": "一场能源大战即将来临。 Here Are 7 Ways to Tell Who’s Winning  Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONHdFSnk0Y01VU2RIN18yUjMyX3NhV2g4MnJuMEp0cGhuV3BGRmJtSWxpRHBlZkZxQWJ2MGNSNmJzbXNlaTY3ejVsdGZOQS05RzJhX042RzBSU29xVjRGbWlZMVktQlZObmh0T1dRRTFXOWZkQlVVQWNZTlhyTUZSVDlRX2tJcjdUWUlTVDZRT194Q0RRVC1HdlhfZUFnVXVTS2lnQ3ZCdlRtUUpnNm13enlVTkxfYXdlbXVNdw?oc=5",
+          "timestamp": "10:30:32Z",
+          "source": "Bloomberg.com",
           "sentiment_score": 0.0
         }
       ]
@@ -151,48 +151,48 @@
     "ai_tech": {
       "title": "AI & 前沿科技",
       "game_theory": {
-        "bull_drivers": "AI 基础设施建设高景气持续，芯片供应依然短缺",
-        "bear_drivers": "算力能耗制约 & 估值回调压力"
+        "bull_drivers": "生成式 AI 及大模型生态商业化落地加速",
+        "bear_drivers": "主要国家针对大科技公司的反垄断与AI安全监管趋紧"
       },
       "items": [
         {
-          "title": "一些专家警告称，人工智能大脑设备可以实现“精神监视” - 哥伦比亚广播公司新闻",
-          "desc": "一些专家警告说，人工智能大脑设备可以实现“精神监视”",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWJqRlRFMFdEVy1QQkVyV2dJcEFRaVFmM3BMajE2VHdrWVVyQy1ET1NSRDRPSEVEUGRrV2ZGUGdxejIwVTBOMzhjTjJ5Vm1xVUFYQ09sRUo5NTlnNUVKVTdMd3A4WjhFMThjeTZ4SHpLVnltMnRGNFlucHhPUGJsTU9LbkZ3U3ZVSW9TLQ?oc=5",
-          "timestamp": "15:34:48Z",
-          "source": "CBS News",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "英伟达订单取消引发二手人工智能芯片市场供过于求 - 卫报",
-          "desc": "英伟达订单取消引发二手人工智能芯片市场供过于求",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPRGdSTVY2NGhVS3BnYUFNSnpPT3dfY3hRUU5JcVRCWFB1OVZtd2JCbGVmN1lOUWhiXy0yLTN3Rnd3eV80eFJrdU1sMGNRNURNSVVkdll5R2tua3F6V3h3N0xvbFZtXzZMSG8xQ3BJUzJsQnk4LU1QMWRfN3p0cDdaR2NVNlctamZ1RHBxTExIVnlSTzJva1lyY3Z6WjZ3UXRqQXp2Sk9TcC0zYkxCYXNKYWlSUVQ?oc=5",
-          "timestamp": "18:28:00Z",
-          "source": "The Guardian",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "意见 |韩国向美国发出关于人工智能的警告- 纽约时报",
-          "desc": "意见 |韩国向美国发出关于人工智能的警告  纽约时报",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOS1LVUFKTGhNMzVIUXdtWWVERW9wQkhyQ2FfX1QteXhueGh5aVBzQ0laRjNwcUFGZTZOQVpYWm1vMHRtcTRHb3BwSi1FVkFUaHBoVkRVOXRCSUdhVXJvVnZnSG03NXBLT0ZEOUtJRllIdHBDWVcwZ0JsNUx1MU16OXBsbGtyb0tsaEFnWVFxcVFoeDVfdE9j?oc=5",
-          "timestamp": "06:00:05Z",
-          "source": "The New York Times",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "科学中的人工智能：回答 5 个存在主义问题 - 麻省理工科技评论",
-          "desc": "科学中的人工智能：回答了 5 个存在主义问题《麻省理工科技评论》",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORnJWMUJfRlJXN2dYbjhxVkpqY1BEcHc0M1JJbnBzWjE1aHd5UkhOWGlKMmVETWRhMVVXTlZ2dzdxZGk3MEp1UzRnZnJielkySU5jdW5WTGNHMzZOWHBwQ0lJOUFjVWNFaFA5QlhCUkdTcUR0ck9ubm1Tcm1UdTdackZaRTBQQXlVOUt5VWRnWlFCU1hpWGxLZHREd1nSAaIBQVVfeXFMUGVrRGFGZUVaQWM0cm1DZjRDOUpxTEJVNkg5Zm00aWRZZWJkSUhrTmhFYzFhTGhSWmtKZ2NRUnJjQWtiR2hCZ3FZUUh3ME1EU3lxRUhWWjFlVnhRaHpwSWtKM3VjX3B6cGxGZW03REZuSWhPdGlvLXRfMGhwVnp5Ti0wU2duSGtDdERvWlJOSWhSU0pGUmlFODlDSkRfZlFnZDBn?oc=5",
+          "title": "人工智能正在给人们带来未来冲击的极端案例 - 麻省理工科技评论",
+          "desc": "人工智能正在给人们带来未来震惊的极端案例麻省理工科技评论",
+          "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1RCZTlZU1RQS0UzUU9PZXJ3MFU2WEl1dm93TzRyRjBMT19TYVZOODNJaV94UlFNM1RuY21NN3ExRTBRcVJTOTN4NW1xRXhXTnB0UFRLV3AxS0J2RVlJcXVKUzBUY2tfNExlOHBYVWctMk5wTnU2Z1QtSFV1Y1ktdXNzYWVTcExlcE8tMzRaY2FRaWZwaHJNaU8yY9IBoAFBVV95cUxQYjhxWUY5XzNxWjgwOHo2bWZRaG0zZjF0QlRuc0I5SFEzTWNwU3BtVkJYVm9sem81QkpzU2x3a2xmRlJtWTg3dUFrenVmY2FlQy14RjMyRW9JY0VkTDV6eWFhTlpRR3I1UTh3QWJsOHd1eDBFVzNfY1pOUXUxR2ZKUFgzQUxrZUFwOXlHUHp5RGVJaTlEcTI1MWtLMXg4Qmlp?oc=5",
           "timestamp": "10:00:00Z",
           "source": "MIT Technology Review",
           "sentiment_score": 0.0
         },
         {
-          "title": "SpaceX 与 Nvidia 的交易标志着人工智能力量的整合，但存在风险：大型科技公司的 Kantrowitz - CNBC",
-          "desc": "SpaceX 与 Nvidia 的交易标志着人工智能力量的整合，但存在风险：大型科技公司的 Kantrowitz CNBC",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdmUtdTZEQmxPMlJ2QjFKbzJZNHc2ZlM1OFFKWG9lbUtWTUxYempYa2ZuS3NtdjVMNmZ1QWlZWVZQRlc3NzlhcUJwbHBsdTFyallQRjBjY0hfZXFlc1g5N3k5Y2lFa3ZkMXYtcHBaYkR0LVdRRUQtdElLRjY5ZFAtMF9nZFg1UDF4WENuM3NHT1JZTUo4dVBrMkRLejFDeXFRWWN6U1FvR2dVQnVPcUZ6di1LcmVPZWI5N3F5VVZHcmt6b1U?oc=5",
-          "timestamp": "15:40:51Z",
-          "source": "CNBC",
+          "title": "2026 年是人工智能失去意义的一年",
+          "desc": "2026 年是人工智能不再有意义的一年",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRenFSSHV4c0FUTjNlQjdoMk5tZDNIc28zMy1Ld3dma28wT3hNWWdnR3dkc1FHeUNuMVZvdFR4ZUItWUhzcURwU3pjSUtRQXNONUlXQ1k4cjFkYzJkVlp5blcyWWNjdDJjN3Fmb19OVHdBT2NkUmJEMnVVaGc?oc=5",
+          "timestamp": "13:00:46Z",
+          "source": "Gizmodo",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "OpenAI 的 Altman 警告人工智能已达到转折点，敦促加强联邦监管 - ABC News - 突发新闻、最新新闻和视频",
+          "desc": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ21jdE1xaEVaUklmR3V0c29QZDRtVEZWZGFBWGJQdFBOX1M3QVFabU1laUhrRXMyOEptV3BsbEtKLU9GMkxxN3NDZDB4emRoZEdSbXRJQS01alBhOTVPTGIyeGYwbnhMSm8xYUVZU1cxeUlIWWVqcm4yVjVfUWdtZUdZQVZ6X3gwbmhvczBqZDZON1dKaTlWWlhpeDBDcllQZVhjONIBqgFBVV95cUxQbXE2Y245bDJsazY5Q1dhQTBFUnR2bEZGSkVzSHNac0NJZld0ZVU4UWlYZjRlOV95eXNZTkNRdFBFVC1CN3NRLWJ6ckR6VWd2bXVJRWFydGZwbEZtNXdDeTNKYjF4M1JzNmdUMERPQ0xrT1U0V1lsZExXLVRiYWFNc3VBbk1UUEEwVThPWjBLOTFoZnBWbjN0VW9zNGZRNENsNHVfTkYyYkVjdw?oc=5",
+          "timestamp": "18:47:24Z",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "人工智能“坏机器人”如何威胁公众访问英国文化档案 - 卫报",
+          "desc": "人工智能“坏机器人”如何威胁公众访问英国文化档案",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEtNdm9wSjlXRjFqQ296bjR6aDFkUERZdDJFVWI3bHJ0RFJfSVhxUzBZTElHaHYycnQ4Rm9xR1ptLWJlMWM4YUUycmlfTF9fVFIzLVhhcjhHdWNOcE9UNnBKSUhLei03anYxSUlrbnJEMzZJRGowc0xlLXBldkVyekZJT2IzNVhYcXZRMjBxSDN3RExW?oc=5",
+          "timestamp": "07:00:00Z",
+          "source": "The Guardian",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "黄仁勋的事件如何加剧了 Nvidia 的人工智能之战薯条 - 纽约时报",
+          "desc": "黄仁勋的事件如何加剧了 Nvidia 的人工智能之战纽约时报",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4TGJtb2JEcVIxM1Y5elZ0U1hFMGdTMnp0SnMzZEFvVVk1R2lkYkJWY3hwLW4waFg0NXZSc1BGZFRfWWk4M2kyOWJKMXo2NTVtazA3b1FSZ2JsRG9VeUFUOW1HSjNXSlpxdmxxMVV6T3JjQThPTURFenk2ZTlydXBVbWZTUQ?oc=5",
+          "timestamp": "20:03:16Z",
+          "source": "The New York Times",
           "sentiment_score": 0.0
         }
       ]
@@ -205,11 +205,11 @@
       },
       "items": [
         {
-          "title": "战争、不安和动乱：定义 2026 年的地缘政治时刻 - CNBC",
-          "desc": "战争、不安和动乱：定义 2026 年的地缘政治时刻 CNBC",
-          "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95aVI3UVJHMkg4U3ZwZ0pFbmhrVHEzNDZ1bkxpRk8tTmY4dlBPRG1HUDJ2TC1aQjlWdHBJVDZqdmRKc0hDRTBwLWtxN0x3NUJPUGpZZmdybHNSZkN2MFFlbkxUWkxocGNwRnd0SDhFcWR5NjTSAXhBVV95cUxOT2luMmcxWF9pX2d0Zkh0YTA0bm13RXVkOXhqTzBWYjZFRnBMQlE0dkF0RnNkMzJsd3BRSXg4UGlnSGVqaGJ0UU91M2pmcE1ydGdpbElkYnFSMEJOeVlrZTdKbTZpR1h3eXNYdVMzZzlYOG1BUjBTcFU?oc=5",
-          "timestamp": "07:22:50Z",
-          "source": "CNBC",
+          "title": "中国、芯片和地缘政治 - 地缘政治的未来",
+          "desc": "中国、芯片和地缘政治 地缘政治的未来",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rSGFzMllfZ1JaX2ltQzk1aFlZRjd4ZFk0Z2dkZVhlYVI3dmpNQVowTXlqdkJUb1lSREV3bm1KS05keDYzcWJaNDIyTW1MZ2dyUDB5NWgyZTc0Q3JFb1NrVUc5bFN0amNhNFU5NA?oc=5",
+          "timestamp": "11:00:32Z",
+          "source": "Geopolitical Futures",
           "sentiment_score": 0.0
         },
         {
@@ -237,11 +237,11 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "迈阿密之后的欧亚大陆 - 地缘政治未来",
-          "desc": "迈阿密之后的欧亚大陆地缘政治未来",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBybXR2WHZUdmtSeWVTVWUyXzB0aVhodF9YRTFKVHZ6U2V1bmJvNnpOZHpIaFJraWNpVlhOSTNrUG83NnJHTUZDdGtJZmhFaHUxMFFYREFWUVcwaGk5dG1vSHVn?oc=5",
-          "timestamp": "11:00:13Z",
-          "source": "Geopolitical Futures",
+          "title": "When geopolitics trumps human rights: instrumentalization and the making of the European Court of States’ Rights - EJIL: Talk!",
+          "desc": "当地缘政治战胜人权时：工具化和欧洲国家权利法院的建立 EJIL：说话！",
+          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMG9zRGRsY0xjR1NIVXd4MWhfMHM4ZzNYbTZMN0U4RW9pXzFCakp4REFPWFd5R0h1TXJEUmNkU1V6WmhQeDhiWVFFdFZUZFduN2VPRk14c2RMYmQ3dzhwVHBjOS1nd0pjUmMzbUdPY1ZOUHBJb19SdHktQzBiU0xWWDA4dDl5NzhnOGc3Vl9pUHVFYnZTRnFkREF6aG1XUXFLQXdCVjdIQjcwcG1ZQUFsc2ZNNnBZdWRwQjY0c01LZnFvTTdxUkdaNlpYQ3RXbDdkYnc?oc=5",
+          "timestamp": "14:38:23Z",
+          "source": "EJIL: Talk!",
           "sentiment_score": 0.0
         }
       ]
@@ -250,8 +250,8 @@
   "market_sentiment": [
     {
       "label": "贵金属（黄金/白银）",
-      "value": 0.1,
-      "sentiment": "震荡中性 (评分: 0.1)",
+      "value": 0.0,
+      "sentiment": "震荡中性 (评分: 0.0)",
       "sentiment_type": "neu"
     },
     {
