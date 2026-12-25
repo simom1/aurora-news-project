@@ -1,8 +1,8 @@
 {
   "report_metadata": {
     "version": "2.0",
-    "last_updated": "2026-12-25T06:00:03.547457",
-    "report_date": "2026-12-25",
+    "last_updated": "2026-12-26T06:00:03.612998",
+    "report_date": "2026-12-26",
     "title": "AURORA | 战略情报简报"
   },
   "prices": [
@@ -14,8 +14,8 @@
     },
     {
       "name": "白银 XAG/USD",
-      "price": "42.75",
-      "change": "+3.12%",
+      "price": "42.42",
+      "change": "+2.32%",
       "up": true
     },
     {
@@ -26,9 +26,9 @@
     },
     {
       "name": "布伦特 Brent",
-      "price": "88.22",
-      "change": "-2.68%",
-      "up": false
+      "price": "90.80",
+      "change": "+0.17%",
+      "up": true
     },
     {
       "name": "英伟达 NVDA",
@@ -38,8 +38,8 @@
     },
     {
       "name": "比特币 BTC",
-      "price": "48,565.47",
-      "change": "+3.33%",
+      "price": "49,772.76",
+      "change": "+1.19%",
       "up": true
     },
     {
@@ -58,43 +58,43 @@
       },
       "items": [
         {
-          "title": "12 月 25 日星期五无贵金属市场报告 - 路透",
-          "desc": "12 月 25 日星期五无贵金属市场报告 路透",
+          "title": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027 - Nasdaq",
+          "desc": "Gold Is Heading for Its Worst Year Since 2013—2 Ways to Play It in 2027&nbsp;&nbsp;Nasdaq",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQOERkLTBrcjBfcDlGYVpJa1F2a3JPRTFmdTNXbmRCMkwtN3RERmpGb19ReDdfUHEyQktKWDVCZVlzeXBTNWl1aUE3SjlyWTMxMWcwVjh5ZlJrRWdYZ082bzlfbUR2dHVkWHdEckM4OHdONDdkb0s1V2dsY1cxMXNVc1M4d0swRVJZVTZQSA?oc=5",
+          "timestamp": "15:20:00Z",
+          "source": "Nasdaq",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "No precious metals market report on Friday, Dec 25 - Reuters",
+          "desc": "No precious metals market report on Friday, Dec 25&nbsp;&nbsp;Reuters",
           "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
           "timestamp": "20:36:58Z",
           "source": "Reuters",
           "sentiment_score": 0.0
         },
         {
-          "title": "AHMAD FX 公布黄金市场分析 - 雅虎财经",
-          "desc": "AHMAD FX 公布黄金市场分析 雅虎财经",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHRyUkxHRXZ0bXk2LXItYkR6OFRTeXY4QkpqY2M0WlZpXzRidTNSdEJuN1RVUlVzQWt3TzJLQzJUa2kyN0lJTUtaWkhGN0lRVzM3emctcGdqdHlvSEMzeHllVHBaS2E1b2FPNDBFeVp0YzI3c1hIRnpoTEZ5YXEycnUtRmI3dUZOc0NfRjY5ZmlQempPYVphZHpKQm1wUnB5aHc?oc=5",
-          "timestamp": "18:53:00Z",
-          "source": "Yahoo Finance",
+          "title": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks - Financial Times",
+          "desc": "Gold to recover in 2027 after savage year-end sell-off, say Wall Street banks&nbsp;&nbsp;Financial Times",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPS2V4aGo2SW9JNWNORkhMcElHS09BdlFqZEhIa3NLSWE5SWcwZDlINXV3c2h4YkJvYVBSTXlHbDQyUkF6U3JrU3pYemlldk10OGlGX1k0UVYzbmo4a2t1cXJyaEo2Z3RNOXk0dUlGR1BJY2c2MU1iRzIyYmVtM1Q5U0d5UlU?oc=5",
+          "timestamp": "14:00:08Z",
+          "source": "Financial Times",
           "sentiment_score": 0.0
         },
         {
-          "title": "TradingView 上的 CNBC TV18 新闻，2026 年 12 月 23 日 — cnbctv:ef67af935094b:0 - TradingView",
-          "desc": "TradingView 上的 CNBC TV18 新闻，2026 年 12 月 23 日 — cnbctv:ef67af935094b:0  TradingView",
-          "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE12MzJuZ0JhUnVtWnpmUlpWVmlkOVpLWjY0dV9YeWozR215ekxEZEtrZkdYWlhtQ0ZVRTY3QllWNDFfUHFQOWxjMUlMODJaU1Z2ZDRJaVB2b1FxMnc5a0h5UEgtcnZJQTQ?oc=5",
-          "timestamp": "07:18:00Z",
-          "source": "TradingView",
+          "title": "Build resilience through gold and commodities - UBS",
+          "desc": "Build resilience through gold and commodities&nbsp;&nbsp;UBS",
+          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPem9GdVFNZ2YzSEF3UXdsWktxMkNhVFR2ZlV6US1lcjJEbmJkUDNRTG9xNlg1TzNuLW9hVUdHbGhfd3VKd3lsZWk0NmkyWU5pa0VCbW9NMjg5c3ctWF9LNGVfUDBnX1VBQTQzdHNmNFNZTmZTeVZBM3l0UXJFVjdfcV8xNjlhSFVwUmRUNWFB?oc=5",
+          "timestamp": "13:57:34Z",
+          "source": "UBS",
           "sentiment_score": 0.0
         },
         {
-          "title": "今日黄金图表：买家搅动锅底，但我们能在多大程度上相信平安夜的反弹？ - 投资直播",
-          "desc": "今日黄金图表：买家搅动锅底，但我们能在多大程度上相信平安夜的反弹？  投资直播",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNS1J5dm9mNlBvektPSEpVeC13VFR2Yzh2bzJaaVhCUklBZHNpbE1rMnNUS3V6NVNqaVQyYkVwQk9nX0FkdjVNNVZMV2RvLUc5aDBJOEtRcEpLS0I0YXloRVd2M0FaSTM0bFlXMVRVdU1HUmNXbkpyUnVEY1pGQmpTZWMtS0FvREdjZ3pFNGF6Sm5lVU1ZVTViWEZwQ0xTQXFWVHA5WWFPMFBfNkpJQkdRZnAxSVQ4VFFiYnZkRkFiUDg3aDBoT01rQ2RKMzg?oc=5",
-          "timestamp": "06:46:20Z",
-          "source": "investingLive",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "金矿股票可以支付退休人员的账单吗？ - 雅虎财经",
-          "desc": "金矿股票可以支付退休人员的账单吗？  雅虎财经",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUzd5NFZET0ZlLXREaDFYeUpGM2xfN3RsdDlPQzM1VjluT29Yem5TY3hoQVgteDhTUlhYaHd4eGtsZzR5WldRMGR1aHFITGhjUV9QUGo5Wmx2Q0FwcVQ3NDBRaVRMY2RyRWpsNHpBYU9KUTc4bkhna3E4Q2NOZ09YS0dUZkw5U3FyTGVwQXA4REN1blVDZElCalVEMHYxNnN3?oc=5",
-          "timestamp": "15:00:52Z",
-          "source": "Yahoo Finance",
+          "title": "How commodities can diversify your portfolio in volatile markets in 2027 - Financial Post",
+          "desc": "How commodities can diversify your portfolio in volatile markets in 2027&nbsp;&nbsp;Financial Post",
+          "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONHR2dWF1c2lQQzJUSFJaTmVlS2VLRTFYZGpBTVc2QzBHMENWbTFPV3N5S0F1VXVxQlIyX09zNGdUMVd3Zi1vV05ob2ttZXhjUi14RTlOeWFWbjJrdWllUzVRZUtyMFVqTVlOdUEwa1hQWXJVRUljVmJoS3Jydk5aZXJmUG1HVTduemMtaGV2UG1IelU?oc=5",
+          "timestamp": "12:00:00Z",
+          "source": "Financial Post",
           "sentiment_score": 0.0
         }
       ]
@@ -107,43 +107,43 @@
       },
       "items": [
         {
-          "title": "假期周末前石油期货收盘涨跌互现 - 华尔街日报",
-          "desc": "假期周末前石油期货收盘涨跌互现《华尔街日报》",
-          "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNcEtnTTVPWGZ6M05XbndwUXlOeHlPRDNtTEFuN0d2bGNvcU5pX2tOdGVTWVczc3ZKdFZHbTVkd2NYRk5SdkNFQ0U1YkgtSUNFYzljWU1RS1ZzSmFTMUtLcE80X3lfbG5VSkZYM0ZMWkkwTzM5TjhISjV3Q0Z6SVV5WEJ0UTdIM3pSdVRLQWw1VVRFWUdmSjlnTGZ0ZW8wZ0c1cWRUN0pn?oc=5",
-          "timestamp": "19:26:32Z",
+          "title": "Russian government says new equipment at oil plants will boost fuel supply - Reuters",
+          "desc": "Russian government says new equipment at oil plants will boost fuel supply&nbsp;&nbsp;Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNNjFCcnJKaE1qcHoyOWdIRFczUDJQb09mNjdidTJ5d1lkaUt0YXp5RnlUdDl5eDNWcXdaUTdLWkhDYWdxczFLbmY4YW1DOHgwbjVQQlNiT2RmcE50c2xNdjhuNDJkeTBQSnF6SEFxRDBlSXA3eURBekprQmk4bVhBWk5HODZiM0x5a0hLNVBtSjUtMV9DZ0V2bVhtR1ZqWGVjVkZ6R1NKYVFhMEFTMGR1Y2EzdG5TbkFQVXlHUWVGc2E?oc=5",
+          "timestamp": "13:41:43Z",
+          "source": "Reuters",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "U.S. Crude Oil Supplies Post Weekly Increase - WSJ",
+          "desc": "U.S. Crude Oil Supplies Post Weekly Increase&nbsp;&nbsp;WSJ",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5",
+          "timestamp": "16:18:00Z",
           "source": "WSJ",
           "sentiment_score": 0.0
         },
         {
-          "title": "截至 2026 年 12 月 23 日的当前油价 - 财富",
-          "desc": "截至 2026 年 12 月 23 日的当前油价",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVlhObXd5Ykl4NFdGQ1BSUEpucVltbkJ1MFVfZjZJU2lfSkZJUGRCSk0ySzFrN0ZzV3dSNk1WV1pkdXJwa1JVQmdrQkdYQXBPcWlHbzRsYnVyRG82b3BzZmdB?oc=5",
-          "timestamp": "12:15:00Z",
-          "source": "Fortune",
+          "title": "Energy-importing countries paid $680bn extra for fuel in 2026 - Financial Times",
+          "desc": "Energy-importing countries paid $680bn extra for fuel in 2026&nbsp;&nbsp;Financial Times",
+          "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnR1N3FPaFdrYXBLelZKMjFMbUxHV1EtMnpDd3I3R3c4VHNyU21jcnJmRDNVVG00aktfUkZQSDZxcElyTGpmTW5udEtIV254bXFpUWt6WE1wbWtGMFpPU1BCbmlXSGFSVU9OWnVEMWRBczVXUTBhUWJhRlQxcE5OYlhUWWw?oc=5",
+          "timestamp": "05:00:18Z",
+          "source": "Financial Times",
           "sentiment_score": 0.0
         },
         {
-          "title": "EIA显示美国石油库存恢复攀升——今日原油价格|石油价格网",
-          "desc": "EIA 显示美国石油库存今日恢复攀升 | 原油价格石油价格网",
-          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQeDRPX1o2TWlzR0JKV3NGOE5DclZfMk5fMFhfWnRCVWR3ZFVkb3pPLTNHYkdrTG5xZUE0YmplTi1HS2ZiMVNRSHlaMjYyMVphemk3MEZLTTFlVDBKN05KVlBLWFVpV2ZpMXFzdU00V1l5dEd0RC1ka3ZuazVKbG5tWVhuZGJkSE5mdkN6VGtyMDg1cWRoc1RaZGlOMTfSAaIBQVVfeXFMTmgyQk51S2NKX2dHYWtHRWhYS0laRm1rdjVqS0czRi1LS3Z6SldRZ0hjQVVzUTdneFFWc1BhWHJiNWFsM1ZnSTBUMVpfQXpMdEdMWkdmSkxmZGVRQXpGYmU2bFZHYlFoZGZVbTB2WG5oWElqeTUtUkw4TE95bEtsWXYyRjBoMDhuNExzZjN1OWVqUWV5ckZJX0hCanJVc0Y3ZmRR?oc=5",
-          "timestamp": "17:05:00Z",
+          "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader - Crude Oil Prices Today | OilPrice.com",
+          "desc": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader&nbsp;&nbsp;Crude Oil Prices Today | OilPrice.com",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORnFiSG9WV1VKajNPU3lrQWpxd0tCc3ZMNGx6LW93bWJGdUE3cGJKWjRqN2NZeEJCZmFyeWRTd0tWZVlUNjlkMHVWX1JIX2R5NXp1SUJvSlhpZHBRZEtHU3hyQmVEYU1ZLVhRakpuRy1faTdwRHdya3VsaTU4Z29IZTNLZ3ZpMUg1LXhZemVCdDh3eFJqdFNIbGV5cTFoVnRIcXpCWFM5RkJaQXBqVjg40gG0AUFVX3lxTE5FTDJNWWQ4TU5YNzJZbnJPTzRWQmwtSVV6dEwwTUdWUHNXU0dMUTdDczZjT2VqWFVRUjFlZEJRcWdMVDVSZThPU0poUWRlWFp2dF9OSWhQTExFamF5SjRwSC0yQ0VIMVhHcGtUVUFLZXVQMFNUY0FOZE1XRzgtQlgxUFFvWGxyRWVENDFGVDRpenB4eGNQQ3cxNVBqSldSZlVxTHRDTnlZTThHMjd5bzVKNVZBUw?oc=5",
+          "timestamp": "20:00:00Z",
           "source": "Crude Oil Prices Today | OilPrice.com",
           "sentiment_score": 0.0
         },
         {
-          "title": "尽管价格飙升，俄罗斯石油和天然气收入仍创六年新低 - 路透中文网",
-          "desc": "尽管价格飙升，俄罗斯石油和天然气收入仍创六年新低 路透",
-          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQRkFiN0VIdlpNY2JUeXlIRFR2ekllUWhGUmotSzhaaC13QkJNMkpib0IwVkRHU19pSG9CcjFPenJFcGNkT3BMLVU2RVdwbFNBN0JlR2NGbDc2dU5WMkZNMjlOZVVLVWdyTWlXaWxKZ1pyT1BOUHhOeWRyUzE2VkRubWMyNE8xaDh2OUhuNTJIaG0zdHN3YXRla1h1d3BWWXJ5X3czOTZLNU9XcU5IZ1N6aUxJSQ?oc=5",
-          "timestamp": "14:43:12Z",
-          "source": "Reuters",
-          "sentiment_score": 0.5
-        },
-        {
-          "title": "一场能源大战即将来临。判断谁获胜的 7 种方法 - Bloomberg.com",
-          "desc": "一场能源大战即将来临。 Here Are 7 Ways to Tell Who’s Winning  Bloomberg.com",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONHdFSnk0Y01VU2RIN18yUjMyX3NhV2g4MnJuMEp0cGhuV3BGRmJtSWxpRHBlZkZxQWJ2MGNSNmJzbXNlaTY3ejVsdGZOQS05RzJhX042RzBSU29xVjRGbWlZMVktQlZObmh0T1dRRTFXOWZkQlVVQWNZTlhyTUZSVDlRX2tJcjdUWUlTVDZRT194Q0RRVC1HdlhfZUFnVXVTS2lnQ3ZCdlRtUUpnNm13enlVTkxfYXdlbXVNdw?oc=5",
-          "timestamp": "10:30:32Z",
-          "source": "Bloomberg.com",
+          "title": "Current price of oil as of Dec. 23, 2026 - Fortune",
+          "desc": "Current price of oil as of Dec. 23, 2026&nbsp;&nbsp;Fortune",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVlhObXd5Ykl4NFdGQ1BSUEpucVltbkJ1MFVfZjZJU2lfSkZJUGRCSk0ySzFrN0ZzV3dSNk1WV1pkdXJwa1JVQmdrQkdYQXBPcWlHbzRsYnVyRG82b3BzZmdB?oc=5",
+          "timestamp": "12:15:00Z",
+          "source": "Fortune",
           "sentiment_score": 0.0
         }
       ]
@@ -152,47 +152,47 @@
       "title": "AI & 前沿科技",
       "game_theory": {
         "bull_drivers": "生成式 AI 及大模型生态商业化落地加速",
-        "bear_drivers": "主要国家针对大科技公司的反垄断与AI安全监管趋紧"
+        "bear_drivers": "算力能耗制约 & 估值回调压力"
       },
       "items": [
         {
-          "title": "人工智能正在给人们带来未来冲击的极端案例 - 麻省理工科技评论",
-          "desc": "人工智能正在给人们带来未来震惊的极端案例麻省理工科技评论",
+          "title": "AI is giving people an extreme case of future shock - MIT Technology Review",
+          "desc": "AI is giving people an extreme case of future shock&nbsp;&nbsp;MIT Technology Review",
           "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOV1RCZTlZU1RQS0UzUU9PZXJ3MFU2WEl1dm93TzRyRjBMT19TYVZOODNJaV94UlFNM1RuY21NN3ExRTBRcVJTOTN4NW1xRXhXTnB0UFRLV3AxS0J2RVlJcXVKUzBUY2tfNExlOHBYVWctMk5wTnU2Z1QtSFV1Y1ktdXNzYWVTcExlcE8tMzRaY2FRaWZwaHJNaU8yY9IBoAFBVV95cUxQYjhxWUY5XzNxWjgwOHo2bWZRaG0zZjF0QlRuc0I5SFEzTWNwU3BtVkJYVm9sem81QkpzU2x3a2xmRlJtWTg3dUFrenVmY2FlQy14RjMyRW9JY0VkTDV6eWFhTlpRR3I1UTh3QWJsOHd1eDBFVzNfY1pOUXUxR2ZKUFgzQUxrZUFwOXlHUHp5RGVJaTlEcTI1MWtLMXg4Qmlp?oc=5",
           "timestamp": "10:00:00Z",
           "source": "MIT Technology Review",
           "sentiment_score": 0.0
         },
         {
-          "title": "2026 年是人工智能失去意义的一年",
-          "desc": "2026 年是人工智能不再有意义的一年",
+          "title": "2026 Was the Year AI Stopped Making Sense - Gizmodo",
+          "desc": "2026 Was the Year AI Stopped Making Sense&nbsp;&nbsp;Gizmodo",
           "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBRenFSSHV4c0FUTjNlQjdoMk5tZDNIc28zMy1Ld3dma28wT3hNWWdnR3dkc1FHeUNuMVZvdFR4ZUItWUhzcURwU3pjSUtRQXNONUlXQ1k4cjFkYzJkVlp5blcyWWNjdDJjN3Fmb19OVHdBT2NkUmJEMnVVaGc?oc=5",
           "timestamp": "13:00:46Z",
           "source": "Gizmodo",
           "sentiment_score": 0.0
         },
         {
-          "title": "OpenAI 的 Altman 警告人工智能已达到转折点，敦促加强联邦监管 - ABC News - 突发新闻、最新新闻和视频",
-          "desc": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight&nbsp;&nbsp;ABC News - Breaking News, Latest News and Videos",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ21jdE1xaEVaUklmR3V0c29QZDRtVEZWZGFBWGJQdFBOX1M3QVFabU1laUhrRXMyOEptV3BsbEtKLU9GMkxxN3NDZDB4emRoZEdSbXRJQS01alBhOTVPTGIyeGYwbnhMSm8xYUVZU1cxeUlIWWVqcm4yVjVfUWdtZUdZQVZ6X3gwbmhvczBqZDZON1dKaTlWWlhpeDBDcllQZVhjONIBqgFBVV95cUxQbXE2Y245bDJsazY5Q1dhQTBFUnR2bEZGSkVzSHNac0NJZld0ZVU4UWlYZjRlOV95eXNZTkNRdFBFVC1CN3NRLWJ6ckR6VWd2bXVJRWFydGZwbEZtNXdDeTNKYjF4M1JzNmdUMERPQ0xrT1U0V1lsZExXLVRiYWFNc3VBbk1UUEEwVThPWjBLOTFoZnBWbjN0VW9zNGZRNENsNHVfTkYyYkVjdw?oc=5",
-          "timestamp": "18:47:24Z",
-          "source": "ABC News - Breaking News, Latest News and Videos",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "人工智能“坏机器人”如何威胁公众访问英国文化档案 - 卫报",
-          "desc": "人工智能“坏机器人”如何威胁公众访问英国文化档案",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQaEtNdm9wSjlXRjFqQ296bjR6aDFkUERZdDJFVWI3bHJ0RFJfSVhxUzBZTElHaHYycnQ4Rm9xR1ptLWJlMWM4YUUycmlfTF9fVFIzLVhhcjhHdWNOcE9UNnBKSUhLei03anYxSUlrbnJEMzZJRGowc0xlLXBldkVyekZJT2IzNVhYcXZRMjBxSDN3RExW?oc=5",
-          "timestamp": "07:00:00Z",
-          "source": "The Guardian",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "黄仁勋的事件如何加剧了 Nvidia 的人工智能之战薯条 - 纽约时报",
-          "desc": "黄仁勋的事件如何加剧了 Nvidia 的人工智能之战纽约时报",
-          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQWHdDdDNUTGdKYnBuWVdzYlF6MUlvN05pZHZ4TGJtb2JEcVIxM1Y5elZ0U1hFMGdTMnp0SnMzZEFvVVk1R2lkYkJWY3hwLW4waFg0NXZSc1BGZFRfWWk4M2kyOWJKMXo2NTVtazA3b1FSZ2JsRG9VeUFUOW1HSjNXSlpxdmxxMVV6T3JjQThPTURFenk2ZTlydXBVbWZTUQ?oc=5",
-          "timestamp": "20:03:16Z",
+          "title": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks. - The New York Times",
+          "desc": "Google’s A.I. Agent Has Arrived. Try These 5 Tasks.&nbsp;&nbsp;The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRF8yTUlNT0tUU3hqS1ZoSXhRMEtMVE44bjIxNk9kLUE1ZGFUa3BKMXpkSWM1SmNyLUNIX3BFaThyNjhGdDJEY2FjM1U5bHdPcWE1Vi1RdG02dnJDc1EzNXRXNC0yNXhiY0JhMlh1TXJmdHd0bUJQS2kzZ01fdmRDMzF2RkVMRWZ5dWJPdTV6QQ?oc=5",
+          "timestamp": "20:11:55Z",
           "source": "The New York Times",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "Gen Z’s love affair with AI is hitting a wall - The Hill",
+          "desc": "Gen Z’s love affair with AI is hitting a wall&nbsp;&nbsp;The Hill",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81VTBxbFloQXRnUU5Kc3JFRkZzQzZzLTRORHY5Yi1BWGlOZElZbnlZcFdOZ0ZYd2VBcGdfS0RaNGdNWGxiRFVlbE5weWZHVTVwdTFzeHFFa3Q0MFRxTzBrNVRjUW03UldfT2Q5c20xMmx2NHkxRlpjQTcxaERkaG_SAYQBQVVfeXFMUGJhTklhalU1TWhYMGhlNnJ0aFc5VVpqdDhpa1RqVS12OHpoMl9TQVNZbWRDb1dEcXZjal9kZmtieVppR0xBUE00LS1ONHgxTExJU2RJYWpXM1pNdFpxdVpvNUpLLVNneU9VdGtralJHNnhsbXhsUDBWUGtVaGVLSnY1ZUtC?oc=5",
+          "timestamp": "16:43:00Z",
+          "source": "The Hill",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - ABC7 Bay Area",
+          "desc": "OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight&nbsp;&nbsp;ABC7 Bay Area",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQRENaTFVxMFYtZVJnN3FsbjI0b1poZl9QRy10OVhyallNT2hOajFNTXpQWEpOTHFHNXpvb0pHbm9ReDRQSHZKTnEzODNQVjBiaUpXeHozMTR3ZENBb0JBb1ZoalBHdzBGX1FGMmNQSkgzT05XWjFBem4tQ1BGYmJmN0ZTc0NncFJWQ05XbHJRaHZJaS1BTUpYREJkUXNsYldNVFRwMGdhNk11X1FOeHRvdzh4NEc4enVMT3fSAb8BQVVfeXFMTm95U0JRNFF6ZXJ5MGtuYXUwSFkwY2NKeHNOYXdFS3dBWk9ybjlUelI4MVh0TlltM2FtOEp3eWdjNTE1MWlhb0VaaGNqb1RNa0dDVVJtV1dlQ0hfN253ZnlaRTFvNFpRWEUtVGs3OUpZUHJtU2Q1VFpmRWFPRnlMNWw4QzhUa3hqamMxaG1vS2tFUEFTZDhFXzA5UXJhbVF5T2F0SlBZMDAyNVJDdmVINnEyVUVkZ05MVXNpSzZqbHM?oc=5",
+          "timestamp": "20:20:35Z",
+          "source": "ABC7 Bay Area",
           "sentiment_score": 0.0
         }
       ]
@@ -205,32 +205,32 @@
       },
       "items": [
         {
-          "title": "中国、芯片和地缘政治 - 地缘政治的未来",
-          "desc": "中国、芯片和地缘政治 地缘政治的未来",
-          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rSGFzMllfZ1JaX2ltQzk1aFlZRjd4ZFk0Z2dkZVhlYVI3dmpNQVowTXlqdkJUb1lSREV3bm1KS05keDYzcWJaNDIyTW1MZ2dyUDB5NWgyZTc0Q3JFb1NrVUc5bFN0amNhNFU5NA?oc=5",
-          "timestamp": "11:00:32Z",
-          "source": "Geopolitical Futures",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "杰基·肯尼迪、中央情报局和时尚地缘政治 - 《时代》杂志",
-          "desc": "杰基·肯尼迪、中央情报局和时尚时代杂志的地缘政治",
+          "title": "Jackie Kennedy, the CIA, and the Geopolitics of Fashion - Time Magazine",
+          "desc": "Jackie Kennedy, the CIA, and the Geopolitics of Fashion&nbsp;&nbsp;Time Magazine",
           "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0drYzgyTnlfaUVQSFJ4ZXdLQ2ppbkRmVnVjd05iQ2ZPX1U2dTFfNlVEM1BIa1Ytek9uUFdSOTVUTE9yb3diVldmSjFRblhfcmJSLWJtR3B2WUdLRFF1X0FaOUZzaF9xLUhaWG90S19KSmR6OUktd3RWNjZzdTZiRnE0QndmYWl0?oc=5",
           "timestamp": "11:00:00Z",
           "source": "Time Magazine",
           "sentiment_score": 0.0
         },
         {
-          "title": "密码学狂潮的地缘政治 - Politico",
-          "desc": "密码学怪胎的地缘政治 Politico",
+          "title": "China, Chips and Geopolitics - Geopolitical Futures",
+          "desc": "China, Chips and Geopolitics&nbsp;&nbsp;Geopolitical Futures",
+          "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rSGFzMllfZ1JaX2ltQzk1aFlZRjd4ZFk0Z2dkZVhlYVI3dmpNQVowTXlqdkJUb1lSREV3bm1KS05keDYzcWJaNDIyTW1MZ2dyUDB5NWgyZTc0Q3JFb1NrVUc5bFN0amNhNFU5NA?oc=5",
+          "timestamp": "11:00:32Z",
+          "source": "Geopolitical Futures",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "The geopolitics of the cryptography freakout - Politico",
+          "desc": "The geopolitics of the cryptography freakout&nbsp;&nbsp;Politico",
           "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZnZjNnlWeUE0Vi16VlNzQVN2eEIzeUxrRFhRTDM4QW90SkVIYnRVdTRqLWVBemVYVk0yZ3pDdGxlQTdCZnNkSXFwUVNfTFozaEZIbFo0YmpDVVFsaGxkTmNZbGZabXgyXzROakEtb1FzSWNzbWswajFVSGZUOWt3SWs3S1ZUeG1CQ2FBQm5QUUNnMXV3THk1cHN2WExRa3UzNzVTdi04dDRUT2lwVWprNVdqdHdWZjYtYXJ0Z3Vn?oc=5",
           "timestamp": "11:55:00Z",
           "source": "Politico",
           "sentiment_score": 0.0
         },
         {
-          "title": "欧盟还是莫斯科？亚美尼亚提议的全民投票将如何重塑其地缘政治关系 - France 24",
-          "desc": "欧盟还是莫斯科？亚美尼亚提议的公投如何重塑其地缘政治关系 France 24",
+          "title": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties - France 24",
+          "desc": "The EU or Moscow? How Armenia's proposed referendums could reshape its geopolitical ties&nbsp;&nbsp;France 24",
           "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOclBKVzViSF95OFZEZ0QwbGFlaWlFdHZodkZQaUZ0NGtkQVhZNDFaa3J5QTUzc0hZNUNEdUNsSVFGTThQSm4xaWtEdllCZEJwaVduTWlYNEhjbGRuSkpFUUI4WTRYTF8tM0t4ZEZuT1FNckdOb1R0VlJWTk10SzI5elc4RFB0eG5aV09GT3pUal9XMnprZUtsOG5Dc2t6MnR4a0RoT3V6MzQ1cmFQTHdrSVJQQ0VreWNkSUNDWUJHcUNvNUU4NXhYQlZtZkh6cjIy?oc=5",
           "timestamp": "10:43:10Z",
           "source": "France 24",
@@ -238,7 +238,7 @@
         },
         {
           "title": "When geopolitics trumps human rights: instrumentalization and the making of the European Court of States’ Rights - EJIL: Talk!",
-          "desc": "当地缘政治战胜人权时：工具化和欧洲国家权利法院的建立 EJIL：说话！",
+          "desc": "When geopolitics trumps human rights: instrumentalization and the making of the European Court of States’ Rights&nbsp;&nbsp;EJIL: Talk!",
           "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNMG9zRGRsY0xjR1NIVXd4MWhfMHM4ZzNYbTZMN0U4RW9pXzFCakp4REFPWFd5R0h1TXJEUmNkU1V6WmhQeDhiWVFFdFZUZFduN2VPRk14c2RMYmQ3dzhwVHBjOS1nd0pjUmMzbUdPY1ZOUHBJb19SdHktQzBiU0xWWDA4dDl5NzhnOGc3Vl9pUHVFYnZTRnFkREF6aG1XUXFLQXdCVjdIQjcwcG1ZQUFsc2ZNNnBZdWRwQjY0c01LZnFvTTdxUkdaNlpYQ3RXbDdkYnc?oc=5",
           "timestamp": "14:38:23Z",
           "source": "EJIL: Talk!",
@@ -256,8 +256,8 @@
     },
     {
       "label": "能源（石油/天然气）",
-      "value": 0.1,
-      "sentiment": "高波动震荡 (评分: 0.1)",
+      "value": 0.0,
+      "sentiment": "高波动震荡 (评分: 0.0)",
       "sentiment_type": "neu"
     },
     {
