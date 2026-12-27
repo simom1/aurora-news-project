@@ -1,34 +1,34 @@
 {
   "report_metadata": {
     "version": "2.0",
-    "last_updated": "2026-12-27T06:00:03.359010",
-    "report_date": "2026-12-27",
+    "last_updated": "2026-12-28T06:00:04.313068",
+    "report_date": "2026-12-28",
     "title": "AURORA | 战略情报简报"
   },
   "prices": [
     {
       "name": "黄金 XAU/USD",
-      "price": "3,646.70",
-      "change": "+0.78%",
+      "price": "3,651.50",
+      "change": "+0.91%",
       "up": true
     },
     {
       "name": "白银 XAG/USD",
-      "price": "42.42",
-      "change": "+2.32%",
+      "price": "42.81",
+      "change": "+3.25%",
       "up": true
     },
     {
       "name": "WTI 原油",
-      "price": "80.93",
-      "change": "-0.44%",
+      "price": "80.63",
+      "change": "-0.81%",
       "up": false
     },
     {
       "name": "布伦特 Brent",
-      "price": "90.80",
-      "change": "+0.17%",
-      "up": true
+      "price": "87.94",
+      "change": "-2.99%",
+      "up": false
     },
     {
       "name": "英伟达 NVDA",
@@ -38,9 +38,9 @@
     },
     {
       "name": "比特币 BTC",
-      "price": "49,185.03",
-      "change": "-1.35%",
-      "up": false
+      "price": "49,628.30",
+      "change": "+0.67%",
+      "up": true
     },
     {
       "name": "美元指数 DXY",
@@ -61,9 +61,25 @@
           "title": "黄金期货 - 芝商所",
           "desc": "黄金期货 芝商所集团",
           "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBQZE1xS1lpN29RNGg5aTVpZDg3aUNRY2JneWhWb092Ympzbk11X1hKX25XcmFzY0tKb3M5RlJPc05GbWpjSkMtMUM0TDBxWmdHMnJGOTNGOXVqc2M3b0pPZUVuOA?oc=5",
-          "timestamp": "07:23:45Z",
+          "timestamp": "21:44:45Z",
           "source": "CME Group",
           "sentiment_score": 0.0
+        },
+        {
+          "title": "2027 年黄金与铜：在美国利率威胁贵金属价格的情况下，投资者应如何驾驭大宗商品？ - 活薄荷",
+          "desc": "2027 年黄金与铜：在美国利率威胁贵金属价格的情况下，投资者应如何驾驭大宗商品？  活薄荷",
+          "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQOFdoM194dXhkOU5pNjlQcFhkanVrdW1DaGx4Z2xYT3F3ZGJhLTl0eEJ5UzZURV8tVjZuT2M5NVM3TkJIV0lDTThIbk1xbG03LUVVYk9KdFhBVVQteFNJWVhOaUlwcktPVURveDZUX2lRWWx1NFl5MTBfVUlVNldGV285dC1iNkgxbzB5Nmp1aXN4TTFtdm82SkplRUcwWGVUXzJNMzRjTHhkcGJNUGpmYVZLZE1tdW4tWV9YcHlZVU9sX0dNczdEZEZqWGpxZVIwY1JHWEZ1TVNObzVQVl9MV1FFU2VFUXgtMEdsR0FnWjI1RTM1RmpJZzdOalkza0s3dTVYSGJqSUJLOFpYQWdINVFR0gGXAkFVX3lxTE1EcWVuNzhqNWROb2tPMVl6Y0JtaVZjNzZvVWp6TURmOXBYY3BJazhYNFlUbW1LWmNveVgzVk1RVktYZzBFM1VsWkFqOGo3OWVneks5cFRIQzVxdGZVR3RFbXdLdk03ZTZTWF9xdnRpRng0SVU0cGdTTm1EOWtQdFFfQ0Nvd050dWxwVFJOSVFTc1hjUU0yTGxDMFlKYUo4anpTaVc5eXRHLVdsMGJaNDZvTTJuWFBPaERtNW9lRWE0Y1NVeW9jbTN2dlZHdHJ5S0ZCR29sWHNUUy1ZLWE5UkxIZ3NFWmZRV3V4MWNDM09icksxNmlIOHRYN1p1MS1rMlhzeGUzbnFRWGtOMl93UFV5UEdUejI0QQ?oc=5",
+          "timestamp": "15:57:34Z",
+          "source": "Livemint",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "黄金崩盘，铜守住：2027年加息周期中大宗商品该如何操作？ - NDTV 利润",
+          "desc": "黄金崩盘，铜守住：2027年加息周期中大宗商品该如何操作？  新德里电视台利润",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOYVRVck14amFjejBhV2JUdkswdTRMdUFqZ1R3VC1Zb2wwX2lrODU4WlVKZEZ2QzJUYUd3UmgwMFdYZkx0ZWVpTmthWHg2TTA0RE4tODVGWkFBVW5hYUwzVGpJcldUWHlnbWxjT25hVTJfT0l3SklBZXo2VFNJYnBlVjJMRERpZWNVYzRMcGR0TS1zR0JsTHRYRlN6dGcteHgzMHIxeWJkYTQxS0FjVThVUEN6MHJUWjlCOVhuTlo0NkprTl9u0gHMAUFVX3lxTFBpX1dwZjZsS2VqcHBpdW5fa052c3B1MU0xbnFkUFdjZGxvcGM5YTA5Q3FfX3lXZUM3cUkweTExSV9sTDl1cGRNdE9FSnRTTC1ES25oUTN6UVhxN0h5dlMtcjM2NlRsd3NTT3UtdFlBb3c0QW1Ybk1LRnRfbndqS2dnLVhCVnhrWUNSby1WSmh1RkxoVndMR0oxb2tURDR3UzNIUU54SGtQTmt4VzdZN1o5bzZVNnlhUGRZMVRfWVpzajYtZldJV1JDLW81Vg?oc=5",
+          "timestamp": "08:41:42Z",
+          "source": "NDTV Profit",
+          "sentiment_score": -0.5
         },
         {
           "title": "2026年金价会发生什么变化？ - 雅虎财经",
@@ -74,28 +90,12 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "12 月 25 日星期五无贵金属市场报告 - 路透",
-          "desc": "12 月 25 日星期五无贵金属市场报告 路透",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMm9VQ2lwUVVmdXVrd0h5V0F0aHh0LWVPVjN2S1ljN0pTMVNBdy04YTFiNXpZcDVOVERVbDhqME5qSjkzY2FQQjl2MzEtRFE1ZHJrVllWdGxHWXVFOG9jYmJadVlqM28yeUVFcEhycHZWQzhxaWRpdkxLcTRsSzQtOGdsakZaXzNpdVc3S0tsRGxFNEpqZ1pWODRkU1o2bTZKeFhFbk5oaV9IcW1qY25z?oc=5",
-          "timestamp": "02:45:36Z",
-          "source": "Reuters",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "高盛、美银美林、瑞银和德意志银行表示金价可能在 2027 年反弹 - Benzinga",
-          "desc": "高盛、美国银行、瑞银和德意志银行表示，金价可能在 2027 年反弹",
-          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaU9KSGFleWFudDg1N0xXbWtPUVdscUVwWGVrckd1Q0UxZnhObF9kdjRDOWRUMkg4ZDBkNkd1c2J0Z3ZJZTV3QmhfTjN2d0Q3SmpFS1VkUjBmUEwwaDMxOHZjNzE4X1V4ZlFweXZGeVJVczRydWNGekpaU3Q2QVAzd09NVlNIUGhQemRwUm5aV1YzTHRyUzNUUXRtN3hNSFhYakltV21PdmJ4SXF3c0I2ZUZndlA3TE5FMkhVbXlxXzYwQkN4dHB1SXFFdFpYZFZ0?oc=5",
-          "timestamp": "15:30:06Z",
-          "source": "Benzinga",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "通过黄金和大宗商品增强抵御能力 - 瑞银",
-          "desc": "通过黄金和大宗商品增强抵御能力 瑞银",
-          "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPem9GdVFNZ2YzSEF3UXdsWktxMkNhVFR2ZlV6US1lcjJEbmJkUDNRTG9xNlg1TzNuLW9hVUdHbGhfd3VKd3lsZWk0NmkyWU5pa0VCbW9NMjg5c3ctWF9LNGVfUDBnX1VBQTQzdHNmNFNZTmZTeVZBM3l0UXJFVjdfcV8xNjlhSFVwUmRUNWFB?oc=5",
-          "timestamp": "13:57:34Z",
-          "source": "UBS",
-          "sentiment_score": 0.0
+          "title": "2027 年金价预测：32% 的上涨仍将使金价跌破历史纪录 - InvestingLive",
+          "desc": "2027 年金价预测：32% 的上涨仍将使金价低于投资纪录",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVGNtQ1BiSGlJUmwtOFh2TU94ckFaR3RnS2QzbGdPVmQzcERvQ1M3YTRhbEFhcy1xRGVXSXpSbWUwOFZzMmFKYXk4Q19zbVF1N1ZEU3RJRzZxTjF0OFdYUXhlcGVSQ1FqdVMyLXVKNFRmNHEzOU9Kbml5R1RwTl9kVkRLMENGcWoxQm1xcDdhODE2NklIV29naFc4aWFmT3pORXo3R3B2QmVFb19mLW1JbW9la0M?oc=5",
+          "timestamp": "10:31:06Z",
+          "source": "investingLive",
+          "sentiment_score": 0.5
         }
       ]
     },
@@ -107,11 +107,27 @@
       },
       "items": [
         {
-          "title": "金融时报：2026年能源进口国额外支付6800亿美元的燃料费用",
+          "title": "能源进口国 2026 年将额外支付 6800 亿美元的燃料费用 - 英国《金融时报》",
           "desc": "2026 年能源进口国额外支付 6800 亿美元的燃料费用",
           "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPVnR1N3FPaFdrYXBLelZKMjFMbUxHV1EtMnpDd3I3R3c4VHNyU21jcnJmRDNVVG00aktfUkZQSDZxcElyTGpmTW5udEtIV254bXFpUWt6WE1wbWtGMFpPU1BCbmlXSGFSVU9OWnVEMWRBczVXUTBhUWJhRlQxcE5OYlhUWWw?oc=5",
-          "timestamp": "05:03:35Z",
+          "timestamp": "05:00:18Z",
           "source": "Financial Times",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "从数据中心到委内瑞拉石油交易：2026 年占据主导地位的 10 家休斯顿能源公司 - 休斯顿纪事报",
+          "desc": "从数据中心到委内瑞拉石油交易：主导 2026 年的 10 家休斯顿能源公司 休斯顿纪事报",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYnViYk5NWmVpWkNQdTRiV3Y3ejFXMVhUX2tmRHBQeEFDajdyX0VNQU5tY0piVnBDWDdpeDhjQmQ0OXAzaGFFTlZzeUlWLXZjY0dPZ2F3OVl3Uld4OE90ajNMbFZBdDNZbk4xVXNDZ0ZCcE1vSUxvVGh2LWd4TE84dnVCVFJXS0xiZFBCS0lXLTFYdmNVUE93VEFhaENMYVI2V0hFMENPRkNmMzhuN3ZLLVRB?oc=5",
+          "timestamp": "12:15:34Z",
+          "source": "Houston Chronicle",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "世界上最大的风电场开始在北海运营 - 今日原油价格石油价格网",
+          "desc": "世界上最大的风电场开始在北海运营 原油价格今天 |石油价格网",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcnRKSHlXTmdsM1A2NzNQRU5yYkQwN2d1RGE4cVNSRWxhSWh1cDBfMjdqUUV2YXZvclR5c2I0Rnp6VEhNQnkwZHVfSXBzaWtqaWtNZFZFM0xONHlHdVhjenlqdWhEbnhDempiWDNLaTdXOHBhcDJ3NVV4VkZFWWI1QUNOek8zVEZWUnBBOGo3UDhBWjZNbjJUU0xoc2ItSXFId29fVkF1TC1nVXRJY25Ob9IBtgFBVV95cUxOR3lHeEpCa2thWHVTS1k2MXl3ZW8zSUtLQ1ZqLTRBbHNScHU3VWFYb3ZGNnpvQUxTbFFKenFUZ2NtaWNTaW0tb2QwSnQ2UWRnam9jcnc2RGQ2anp6VDZmMXFuRXh3YnJkaVZMRkF3NFBkM0swdkkzcnljYTNJQjNhamtDVXpINjM1X19RZ1J6cUtHQVJDOGV2OFJueFh3TlNQZnc4cGxSbF9Sa3ZZUW1vLTltd0lwZw?oc=5",
+          "timestamp": "22:00:00Z",
+          "source": "Crude Oil Prices Today | OilPrice.com",
           "sentiment_score": 0.0
         },
         {
@@ -123,28 +139,12 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "尼日利亚能否成为石油强国和清洁能源领导者-今日原油价格| 尼日利亚石油价格网",
-          "desc": "尼日利亚能否成为石油强国和清洁能源领导者今天的原油价格|石油价格网",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORnFiSG9WV1VKajNPU3lrQWpxd0tCc3ZMNGx6LW93bWJGdUE3cGJKWjRqN2NZeEJCZmFyeWRTd0tWZVlUNjlkMHVWX1JIX2R5NXp1SUJvSlhpZHBRZEtHU3hyQmVEYU1ZLVhRakpuRy1faTdwRHdya3VsaTU4Z29IZTNLZ3ZpMUg1LXhZemVCdDh3eFJqdFNIbGV5cTFoVnRIcXpCWFM5RkJaQXBqVjg40gG0AUFVX3lxTE5FTDJNWWQ4TU5YNzJZbnJPTzRWQmwtSVV6dEwwTUdWUHNXU0dMUTdDczZjT2VqWFVRUjFlZEJRcWdMVDVSZThPU0poUWRlWFp2dF9OSWhQTExFamF5SjRwSC0yQ0VIMVhHcGtUVUFLZXVQMFNUY0FOZE1XRzgtQlgxUFFvWGxyRWVENDFGVDRpenB4eGNQQ3cxNVBqSldSZlVxTHRDTnlZTThHMjd5bzVKNVZBUw?oc=5",
-          "timestamp": "20:00:00Z",
-          "source": "Crude Oil Prices Today | OilPrice.com",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "美国原油供应周度增加 - 华尔街日报",
-          "desc": "美国原油供应每周增加 华尔街日报",
-          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQVUZvZDNvVkRCaUhEaUlLWjlEMUYyOXkxTW9JaGZqTHYzcjRmcDBZbktoZXNRbExPVnV1NEl6aGJPeThWcHA5Q1hvUEFWaFplTVJLYkhTVFBQNGhpdFNIVGxaZEw5a0E5WGdFMGd5c2w2ZGlzcUxyOTc2ZHYzNzdsSlpIN3hkR3dCYVZxdVpxREpXUkRuWTlZ?oc=5",
-          "timestamp": "16:18:00Z",
-          "source": "WSJ",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "截至 2026 年 12 月 23 日的当前油价 - 财富",
-          "desc": "截至 2026 年 12 月 23 日的当前油价",
-          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5IVlhObXd5Ykl4NFdGQ1BSUEpucVltbkJ1MFVfZjZJU2lfSkZJUGRCSk0ySzFrN0ZzV3dSNk1WV1pkdXJwa1JVQmdrQkdYQXBPcWlHbzRsYnVyRG82b3BzZmdB?oc=5",
-          "timestamp": "12:15:00Z",
-          "source": "Fortune",
-          "sentiment_score": 0.0
+          "title": "中东液化天然气运输恢复至危机前水平的 50% - 日经亚洲",
+          "desc": "中东液化天然气运输恢复至危机前水平的 50% 日经亚洲",
+          "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
+          "timestamp": "21:26:00Z",
+          "source": "Nikkei Asia",
+          "sentiment_score": -0.5
         }
       ]
     },
@@ -156,11 +156,27 @@
       },
       "items": [
         {
-          "title": "如果人工智能这么好，为什么没有人使用它？ |爱德华多·波特 - 《卫报》",
-          "desc": "如果人工智能这么好，为什么没有人使用它？ |爱德华多·波特《卫报》",
-          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOTTFjMzhDeDNoTnhPVmU3SlBiZWpEejc1MGFrQTI4dkszN0FoeHJHbEhLYUJBWFpaN1pmTEdreWNfVENKLWdhZE9Ta1NodkpZZlp0dnhycWRuN2dsREZlSm9ucWFNOGVuSUEzRGd3eXI4Tkp4ek15WTh0bl9SRlZ4THkwejJjX1BIRWc?oc=5",
-          "timestamp": "15:58:00Z",
+          "title": "我们可以不这样做吗？用懒惰战胜人工智能末日的宣言 - 《卫报》",
+          "desc": "我们可以不这样做吗？用懒惰战胜人工智能末日的宣言《卫报》",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPME02cnhsNU5SVlZ1bVg3M19DeW1oazgtSXd2aWlfUkZCaWtWQ01xM2d4VjJFa0dYQXBDM3NBQzNaUkNRTkJvMHREaHNOUlZlV25jTVNrMkJGU01ZTmJaVDBJQzQ4aGNOb0JLYWFfQWZxTFZNaU1Mb3FUUTZ1aE53RHJmU3pDRVFOaUZTdHcySHFyUE9oNHItVjUtOTE2aVlxQ2RDd1J5ZVI?oc=5",
+          "timestamp": "14:02:00Z",
           "source": "The Guardian",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "“人工智能教父”警告人工智能没有什么动力“让我们留在身边” - The Hill",
+          "desc": "“人工智能教父”警告人工智能没有什么动力“让我们留在身边”",
+          "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAzQXlKcTNuNTB2YlhEUnk3UVpxZEFpdGltdWNwTGI0dk9wTEJ1dFIxSjFnSkdmbkpaYWxBVkRKQ3h1aTkyS0NscmVxRmFMbVdmYjdhOC1vdU00U2RGblVQeU8zQ0pYM0p6MVlnTWV0LVJveXpBaFVoRllRY9IBgAFBVV95cUxNejZYX1V1SHVhMmp4NGRpaVg4MlE3YzJvSUNfcEdtRXdXLWgwTUxyNU05RFZzcHM2XzBwcHdIWnN4SWFIVmxDaHdLRFltYjdValZKSEdxVW1CNkV1b3BVNVpvVFp6a3JGUktMVTBPT2QzY3VyM0hhalJMb2JNR3ZmVQ?oc=5",
+          "timestamp": "16:24:00Z",
+          "source": "The Hill",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "教皇利奥十四世在圣诞节致辞中警告人工智能风险 - Mashable",
+          "desc": "教皇利奥十四世在圣诞节致辞中警告人工智能风险 Mashable",
+          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
+          "timestamp": "19:52:01Z",
+          "source": "Mashable",
           "sentiment_score": 0.0
         },
         {
@@ -172,27 +188,11 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "教皇利奥十四世在圣诞节致辞中警告人工智能风险 - Mashable",
-          "desc": "教皇利奥十四世在圣诞节致辞中警告人工智能风险 Mashable",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9mQ1U4NER5RkJhRVJXdWdueTllNzhXRllzMkdNMWdWSDhYRHJWdlhvcWIwbjZLWVNaLTN5eXRxNnJZVkMzMTdmVzlwVGtEN0FQRDYxbnE2ZExyS1hDRDJmSWpoQTVYYUxtUVJBWVluR0JCTVI5ZWVMVDdFemI?oc=5",
-          "timestamp": "19:52:55Z",
-          "source": "Mashable",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "谷歌的人工智能代理已抵达。尝试这 5 项任务。 - 纽约时报",
-          "desc": "谷歌的人工智能代理已抵达。尝试这 5 项任务。  纽约时报",
-          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQRF8yTUlNT0tUU3hqS1ZoSXhRMEtMVE44bjIxNk9kLUE1ZGFUa3BKMXpkSWM1SmNyLUNIX3BFaThyNjhGdDJEY2FjM1U5bHdPcWE1Vi1RdG02dnJDc1EzNXRXNC0yNXhiY0JhMlh1TXJmdHd0bUJQS2kzZ01fdmRDMzF2RkVMRWZ5dWJPdTV6QQ?oc=5",
-          "timestamp": "20:11:55Z",
-          "source": "The New York Times",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "Z 世代对 AI 的热爱即将碰壁 - The Hill",
-          "desc": "Z 世代对人工智能的热爱已触礁 The Hill",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE81VTBxbFloQXRnUU5Kc3JFRkZzQzZzLTRORHY5Yi1BWGlOZElZbnlZcFdOZ0ZYd2VBcGdfS0RaNGdNWGxiRFVlbE5weWZHVTVwdTFzeHFFa3Q0MFRxTzBrNVRjUW03UldfT2Q5c20xMmx2NHkxRlpjQTcxaERkaG_SAYQBQVVfeXFMUGJhTklhalU1TWhYMGhlNnJ0aFc5VVpqdDhpa1RqVS12OHpoMl9TQVNZbWRDb1dEcXZjal9kZmtieVppR0xBUE00LS1ONHgxTExJU2RJYWpXM1pNdFpxdVpvNUpLLVNneU9VdGtralJHNnhsbXhsUDBWUGtVaGVLSnY1ZUtC?oc=5",
-          "timestamp": "16:43:00Z",
-          "source": "The Hill",
+          "title": "蚂蚁集团人工智能团队加入全球抵制 Anthropic 使用其模型的行列 - 南华早报",
+          "desc": "蚂蚁集团人工智能团队加入全球抵制活动，阻止 Anthropic 使用其模型 南华早报",
+          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxONDgxQW9XbUk4ZUNuR1BQY1NuRzR2cDl3b1lGMmdVUFR3RFNqOXdGdjFrcEJZSFBHdU5HQU04Zm5IS1c0RjNNOEdpVFY2S2FNVHp5RFlLLUc4OU8zY1NRM0VDVHlSOTVha2dRYW9VQUN1VlZfTHRqaWM3QjRweVFsazVRNXM5d2FHRjhjMW9BNmlZQ0hDNkhSNUFzQk1nZ2tNdjMtVFBJRTFLbWNWWDZJdUp1T0ZfUUQ3emRoaWhBS1NkQ2lpNVHSAcYBQVVfeXFMTTVCYXJBV3loTWpRQmY0VXhHMmVmUXhMVGNkVGdQMElNZU15Z3JEcURWRHZCTVhRdTQwajRDR2Q5WS1qVXVaUHk2ZjZqTjRhTUk5TkpQaUFGTUVmUDlBaEx3UFZPejUtOUtURVlaVm92MzJxeGtmRElQR0NVc3g3ZTlrUmFRNWx2cld5RE92M244akdtckxNYzNXMnd2a19uMWpqZkRvaHNJc3dtTlFMaWNOQ1I3akYxMjVkMmNWSTRwVnZ1aFFR?oc=5",
+          "timestamp": "08:59:17Z",
+          "source": "South China Morning Post",
           "sentiment_score": 0.0
         }
       ]
@@ -204,6 +204,14 @@
         "bear_drivers": "贸易保护主义风险上升导致全球供应链受阻"
       },
       "items": [
+        {
+          "title": "新技术的地缘政治 - Left Voice",
+          "desc": "新技术的地缘政治留下了声音",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE51Zk5sVzkxeW9kY3g1Zkc1cVpiNjQ3YWJsc2hiR0J6Y3hfcUc0YnN5OThwRlkxZjF0WjVwYmpkRl9YOFl2THd2LWcyZ3pncnlvOFhGQTJTQWJfV0U3WWxrN1g0SnBPZktUcHZoa1B6Zw?oc=5",
+          "timestamp": "14:44:53Z",
+          "source": "Left Voice",
+          "sentiment_score": 0.0
+        },
         {
           "title": "定义 2026 年地缘政治的四大趋势 - 世界经济论坛",
           "desc": "定义 2026 年地缘政治的四大趋势 世界经济论坛",
@@ -221,27 +229,19 @@
           "sentiment_score": 0.0
         },
         {
+          "title": "失乐园：弥尔顿和堕落世界的地缘政治 - www.lvivherald.com",
+          "desc": "失乐园：弥尔顿和堕落世界的地缘政治 www.lvivherald.com",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaEpQV3k4cGVwSVNhU3p5VW9oVy1pdTNHWFRrY0ZoSFA2YUZqR0VWSDVqMXRjeTFfdkh3Zzd1cHgyU0xON0lIb1VRVkk3RmVHS0J0RUR0T01uU0VjRElsTUlKcE5BelE0MFoxdUlnZG4tLWRWd3lXaERjV0lUczRmeVFqc2JJWmFWbVlKdUhzUHBzTUpr?oc=5",
+          "timestamp": "11:33:32Z",
+          "source": "www.lvivherald.com",
+          "sentiment_score": 0.0
+        },
+        {
           "title": "中国、芯片和地缘政治 - 地缘政治的未来",
           "desc": "中国、芯片和地缘政治 地缘政治的未来",
           "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1rSGFzMllfZ1JaX2ltQzk1aFlZRjd4ZFk0Z2dkZVhlYVI3dmpNQVowTXlqdkJUb1lSREV3bm1KS05keDYzcWJaNDIyTW1MZ2dyUDB5NWgyZTc0Q3JFb1NrVUc5bFN0amNhNFU5NA?oc=5",
           "timestamp": "11:00:32Z",
           "source": "Geopolitical Futures",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "非洲维和行动撤军：地缘政治和国内动态 - GIGA Hamburg",
-          "desc": "非洲维和行动撤军：地缘政治和国内动态 GIGA 汉堡",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVnU5UTRQNWdCT3F1cTZoS2tzMkY0SU1PUnZ3eTNSemxaQXVqWm5Hd0ZsQnR5TjNDaVNfXzVLVk5Vc1dJZ09CUVFTaUZ2NXRSUTVUUWRxRTBnWENrbWV4SzVlOE94WFVQaG9DQldsQUFrMzBuazRQdkY3eEp1QlJBaE1fY3JsUFR1QUxCRnhUc2tqazN2cFFlbHFndjFoSTFfNVN6c1dFSjFmS3UtYnBPdjZYb1F3UlpOU0RsUA?oc=5",
-          "timestamp": "15:59:16Z",
-          "source": "GIGA Hamburg",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "杰基·肯尼迪、中央情报局和时尚地缘政治 - 《时代》杂志",
-          "desc": "杰基·肯尼迪、中央情报局和时尚时代杂志的地缘政治",
-          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQT0drYzgyTnlfaUVQSFJ4ZXdLQ2ppbkRmVnVjd05iQ2ZPX1U2dTFfNlVEM1BIa1Ytek9uUFdSOTVUTE9yb3diVldmSjFRblhfcmJSLWJtR3B2WUdLRFF1X0FaOUZzaF9xLUhaWG90S19KSmR6OUktd3RWNjZzdTZiRnE0QndmYWl0?oc=5",
-          "timestamp": "11:00:00Z",
-          "source": "Time Magazine",
           "sentiment_score": 0.0
         }
       ]
@@ -256,8 +256,8 @@
     },
     {
       "label": "能源（石油/天然气）",
-      "value": 0.0,
-      "sentiment": "高波动震荡 (评分: 0.0)",
+      "value": -0.1,
+      "sentiment": "高波动震荡 (评分: -0.1)",
       "sentiment_type": "neu"
     },
     {
