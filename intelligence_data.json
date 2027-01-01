@@ -1,8 +1,8 @@
 {
   "report_metadata": {
     "version": "2.0",
-    "last_updated": "2027-01-01T06:00:03.170363",
-    "report_date": "2027-01-01",
+    "last_updated": "2027-01-02T06:00:02.762718",
+    "report_date": "2027-01-02",
     "title": "AURORA | 战略情报简报"
   },
   "prices": [
@@ -38,14 +38,14 @@
     },
     {
       "name": "比特币 BTC",
-      "price": "49,351.31",
-      "change": "-1.18%",
+      "price": "47,780.56",
+      "change": "-3.13%",
       "up": false
     },
     {
       "name": "美元指数 DXY",
-      "price": "107.46",
-      "change": "+0.43%",
+      "price": "107.44",
+      "change": "+0.41%",
       "up": true
     }
   ],
@@ -53,10 +53,18 @@
     "precious_metals": {
       "title": "贵金属情报（黄金/白银）",
       "game_theory": {
-        "bull_drivers": "地缘政治溢价走高 (中东局势升级) & 美联储货币政策宽松预期升温",
-        "bear_drivers": "美元指数强势表现 & 美债实际收益率高企对无息资产形成挤压"
+        "bull_drivers": "地缘政治溢价走高 (中东局势升级)",
+        "bear_drivers": "美债收益率上升施压黄金"
       },
       "items": [
+        {
+          "title": "2026年石油涨幅居前，贵金属受挫 - 路透中文网",
+          "desc": "2026 年大宗商品中，石油涨幅居前，贵金属遭受打击 路透",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+          "timestamp": "20:21:17Z",
+          "source": "Reuters",
+          "sentiment_score": 0.0
+        },
         {
           "title": "今日黄金价格：贵金属的最新走势告诉投资者什么 - 雅虎财经",
           "desc": "今日黄金价格：贵金属的最新走势告诉投资者什么 雅虎财经",
@@ -66,35 +74,27 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "由于美联储鹰派前景，金价将连续第四个月下跌，预计年度下跌 - Investing.com",
-          "desc": "由于美联储鹰派前景，黄金将连续第四个月下跌，预计年度下跌 Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa1AxQ19oQXVOWkpQMC05ZTRYUk9xY3lheDVmNzZkRFp3VFpMZDR6ZjBkZk90ZFJERi1zY2FLUndGUjFuR3JjWTVaT3RvVWFnak5mdm5yQk8zWEFHY01oMmliWVhSOElvV29CQXI3YU5vN0lUc3FoSjBxRzYwWmNaVTR3eWh4SzRhTElBLVRRbHlYRXVuanlzT0tLWTZnODFIZUNUQWVnNjhxMjladDVKYkw3OGNGUnFyZDNwMmJYbDlSN0doSzY2VlRXYw?oc=5",
-          "timestamp": "05:57:31Z",
-          "source": "Investing.com",
-          "sentiment_score": 0.0
+          "title": "2026 年黄金：从历史高位到疲软之年 - Forex.com",
+          "desc": "2026 年黄金：从历史高位到疲软之年 Forex.com",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSTJDdzdlOUxqOHByRTlVbHlYQmxSdzdFdWJVQVRIaHNQQzRVQXFrUVV1VUR1ZGROTGlnU3ZzdU1HLTkzSVE1WFEzWFJDWlNkZEhfaExjbFZuMVppSzBmOElGblhqNnJXZEdpdVktWTdpV0JyM3c0cHMyTkZLV01JX3FyNDJFRXBtemlWYk1zT2ZTU3JBd3NkamR5aTEzWm1O?oc=5",
+          "timestamp": "16:43:10Z",
+          "source": "Forex.com",
+          "sentiment_score": -0.5
         },
         {
-          "title": "今日黄金图表：3,500 美元大关开始看起来有点太接近了，令人不安 - InvestingLive",
-          "desc": "当天黄金图表：3,500 美元大关开始看起来有点太接近舒适投资了",
-          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPMDJBWHBKbURpalBVS01oRVZwODJhMWZTT1ByU2tvZ204MkZXM2pLLWVqODVfWUluM19NVlN6bHRGUjkzQTdZbVZLdWpYYmxtLTI1bnBlQVliRl9idDlRcWI1dVNabVRPeDNfRFdMemVPWExuazVSOXlhXzM5eXZCX25mTlJWM3ZFeWt0b3dLMWlQc0pwS1gyeEFqaXhacDkwbG9Ndy1rN2tPX09qMUpCYlpoblBqdVMxUWgwVmRoSjVJS0lZ?oc=5",
-          "timestamp": "05:39:34Z",
+          "title": "白银正在追赶黄金。是时候考虑配对交易了吗？ - 投资直播",
+          "desc": "白银正在追赶黄金。是时候考虑配对交易了吗？  投资现场",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaTdCejZUeEFya2k1SF8wVk5UUC1TX2M4S0padUEtOWw5YlhOMUZoVGdPRzJvLWNpYkNGN1BZbXRyTWcyYWwxYVoyeHp6MWJuYVQ0MTd2X3hDdDg3TWlCLTgwQ09OQXlkV194YXQ1cW9QNWY3UlBxVnliV3RqNHowRXkxZ0ZOcy1Md01NeWV5dzRHeXBNckhncGtFSjZhaTBJbmRPNzlTNUVGX0E?oc=5",
+          "timestamp": "13:47:18Z",
           "source": "investingLive",
           "sentiment_score": 0.0
         },
         {
-          "title": "受伊朗战争和加息影响，金价将迎来2013年以来最糟糕的一年 - 星报",
-          "desc": "由于伊朗战争和加息，黄金将迎来 2013 年以来最糟糕的一年",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPd2N5cnpVR0RPc3E5eGIyTGh1dkJMQTY5OTd1MGIyR1FWaWdqb19reGtucUdEWEVId3NxVlk2VHVkM01VUVN2eUJTVFZWdGVRU25ZS2R0QWE5UEsyZlozOElHZDJ3YWgtMVFVOTU5aC1ENjlQNXJpeEtCUXZHXzllbVc0VUp1R2Fnc3R5Nm5vYlRFenBOSFVEeFVsb2h1MTdtZnVEYlNqRjVjeDRLTUVUdlRrNllmbXJLZ2RZUmlIaGFWTGxQTkE?oc=5",
-          "timestamp": "21:04:48Z",
-          "source": "The Star",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "美联储会议纪要显示可能进一步加息，金价维持跌势 - Investing.com",
-          "desc": "美联储会议纪要显示可能进一步加息，黄金维持跌势 Investing.com",
-          "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQalFTNi1NTDExeU9kNXBSUXN3cnNUdVJsZW5meWwwOTloQlNZX1lfQkxJUHFWZ0lxWVNjVU90X05ZZVh3U0cyZUZIekZCUE9wY3Q1ZVA2MXF4YksxQUZpelByQzF4OWt6c0V6WVhod0ZNaXgya3RQTXBrZmxoOWJTTjZ3ZG9EQ0hfdDNudzdnN182OENGLVJiQVJoR0xPRWJTM2lTZW1TQVUzeTlhOUxaT1VscWRvN2V0MXBNMUJ2Szh2SDctX0E?oc=5",
-          "timestamp": "01:24:17Z",
-          "source": "Investing.com",
+          "title": "是时候卖掉你的黄金了吗？经历了艰难的一年后，预计价格将在 2027 年反弹 - 《南华早报》",
+          "desc": "是时候卖掉你的黄金了吗？经历了艰难的一年后，预计价格将在 2027 年反弹",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTnBYeXhCMURyOTUxUE1KYjBsdHBHbE5BWTM2UjlNMzE0SGtRc1FvN0VLUmI4U2ZRT2lkbUd3Nzg0NkkwVWc4ckZmS2N6SU9JZGhyZWZ2MHRva0NoUHB5Skd1S3lDWlQ1QXd2QVFNc0VmcGg5TVY5LTF3WExjaWcwX0JnUWxRaC1tTWZMWXAzVkJ5SWtXMC14RW9uN2VzNUN3UVJKT2Rubm1RbkF3OW9VQWJkcWltc0FQY0HSAboBQVVfeXFMT3JnREllakp1Wk5VS0hQbThpYzdFTUpVdFlfZV84dC1wNHZrbGZjTTRZNElJS3BzOFBlekNxVmIyVzdQTDdZTW9MN0UySHdKSGZjVFFJeUxNRGRpRzJNQlI2ZTliWDRGZkZVZzlPTnZGY0VkTGhIaHdOWVhpNERVYUt3Y3hVZDdUVFhXTG1nM1FXWHRXZDgtRXRRcUpQUmVXQjJCM2lsa2tGbDByYU81SWVUNmY5YmJxa3FB?oc=5",
+          "timestamp": "08:00:45Z",
+          "source": "South China Morning Post",
           "sentiment_score": 0.0
         }
       ]
@@ -115,12 +115,20 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "德克萨斯州石油大亨警告人们可能“严重低估”古巴冲突对原油的风险 - 财富",
-          "desc": "德克萨斯州石油大亨警告人们可能“严重低估”古巴冲突对原油财富的风险",
-          "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPcWNlcjVsb282YXdabkMwTFlraUJiNW52RlAtRXhDTnNLRlJPTkdENkVKdGNITjc3b3dYQUpJN3Y3VklZajBROXB0dHdqNlB1a2haSV9RaXp2UFlJaHdLeGstaS15ZF9qQ0JnT1NPMGUtQy1qQXBFSHdsa2YxOVVfbUo4SlZsN1NVRndv?oc=5",
-          "timestamp": "18:46:00Z",
-          "source": "Fortune",
-          "sentiment_score": -0.5
+          "title": "在多年的石油和天然气主导地位之后，墨西哥在可再生能源上投入了数十亿美元 - 今日原油价格石油价格网",
+          "desc": "多年石油和天然气主导地位后，墨西哥在可再生能源上投入数十亿美元石油价格网",
+          "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPbUpZaWMtbEx2S0swNXBxV1BodTY2MXVnQ1VTWjB6b25IZ05aS1FHTVlfUmhBQ1I4UnMyQ0xJNUdUQ0d5eUVLOXRoLXotMUR5Q3c5VkxBUFdnWUhsTGdqZ1c5RzFmSENMS1JWTG5zZ0lLXzZadmFKOVpORUxKWFR3WDJuOG5XTHhHRWk0SWU3OGNhSmF1UFNSSGFONFBBaVpuZXVJVnlVdWJ3X0F5SmNWVkJsOHhtMGQ3TFpDbVcyQkNGQTB5SFc0a0kyc2tMZ9IB0wFBVV95cUxNLWxRdllNc0ZTdHlmUXVubEREU0RJU29qSXp2Y0ZYUE5XcG1lOWJjTDVXYy1aOExWRENTSXNxQXlqMzVVdUtwd3ZqZ3c1WGoyME16OUJLLTZCazZiVW1WUGZPaUtqU2ZMZm1WTHZBMU1LcHFCQ0dXQl9Md3psenY2U2pyX0M5R24wd1BSbEFNV3o1OG1MWC1fVGtYLXFlWFlmQXN4NlNOcnlNdm9LbGgzQ1BKVUlXTlktMUptS0pHckdjTkF4dVp4NkxlZnZwMXluVU9Z?oc=5",
+          "timestamp": "18:00:00Z",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "美国原油库存周度大幅增加 - 华尔街日报",
+          "desc": "美国原油库存每周大幅增加 华尔街日报",
+          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWE04dW9QY0xRNWx2X1ZLN1YxWk9STHVLN1NHRk1wWVMyaEREVHZhN0pORmpqZW9VMW9RX2dNUUtDTjcyeEhkS1lDMW53TERNV3ZPUmhfbEFqRGsxdEZmajV3ZU9ERGV3cDREYzZ4dDIwX1VZMVMyemptbWl0YVN1WTV5YWtLNVpnaE14MmN2REtzbUpLTlpGMWNkM0VwZ2pBNWc?oc=5",
+          "timestamp": "16:11:00Z",
+          "source": "WSJ",
+          "sentiment_score": 0.0
         },
         {
           "title": "绕过霍尔木兹海峡的管道为中东原油提供了重要出口 - 美国能源信息署 (EIA) (.gov)",
@@ -131,19 +139,11 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "加州石油卷土重来提醒人们加文·纽瑟姆的能源议程失败了——《纽约邮报》",
-          "desc": "加州石油卷土重来提醒人们，加文·纽瑟姆的能源议程失败了《纽约邮报》",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcmNGWVd3N1RUUTlOQV83QzZEMjdHMjdwa2l5UzNOMGxZeHZLZ2tYMFpzME1TTFVmSVVadkFOVUlFNGVBZW50SE5rSktJdVZBQ2dVMzVBSkxnaXgzZUsxSWMxb2VkR1pxQU93ZXA0MkF3b2RNZU95cE91cTFUVkowU3RKdUtlVmZMeGt3NmY0UjlMR0djdmRjZlhrYzg4Mkd5NVN0UnhUc0g3VGVRWjRXeHJwanVqTDVV?oc=5",
-          "timestamp": "00:45:00Z",
-          "source": "New York Post",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "2026年石油涨幅居前，贵金属受挫 - 路透中文网",
-          "desc": "2026 年大宗商品中，石油涨幅居前，贵金属遭受打击 路透",
-          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
-          "timestamp": "16:41:56Z",
-          "source": "Reuters",
+          "title": "截至 2026 年 12 月 31 日的当前油价 - 财富",
+          "desc": "截至 2026 年 12 月 31 日的当前油价",
+          "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1FQUxWaS13TG5UTTBrc3RmdFQxRHNqV1ZZWXBHNDJ0OGUxck9pRGVad2RibFppTjV3Y0F5U0l3Sy16Ty1uMFhZUHBfNkJ5VHEycWk0Vk5xTG5RcUgwWDJQTnBB?oc=5",
+          "timestamp": "16:11:25Z",
+          "source": "Fortune",
           "sentiment_score": 0.0
         }
       ]
@@ -152,17 +152,9 @@
       "title": "AI & 前沿科技",
       "game_theory": {
         "bull_drivers": "生成式 AI 及大模型生态商业化落地加速",
-        "bear_drivers": "算力能耗制约 & 估值回调压力"
+        "bear_drivers": "主要国家针对大科技公司的反垄断与AI安全监管趋紧"
       },
       "items": [
-        {
-          "title": "是人工智能吗？产生新想法？现在连怀疑论者也说可能是这样。 - 纽约时报",
-          "desc": "是人工智能吗？产生新想法？现在连怀疑论者也说可能是这样。  纽约时报",
-          "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE81RlZjclNhdkJxNnQ2cVZLOWhFOUVUV2lXV1dOY2V6RWVSTVYzZ3hYVFZDbG9jdFRqMHZIYWJUcDE1N0RFOGxzS29LRms1bnZEUkZMalFGczBSZ0F1RGVQQWFvNmYyelgzbW9NOVJMX0hpSjlCSk1zTkd3?oc=5",
-          "timestamp": "10:01:21Z",
-          "source": "The New York Times",
-          "sentiment_score": 0.0
-        },
         {
           "title": "独家|美国联邦航空局签署人工智能技术承包商股权交易 - 华尔街日报",
           "desc": "独家|美国联邦航空局 (FAA) 签署人工智能技术承包商股权交易 华尔街日报",
@@ -172,27 +164,35 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "这 5 个州已宣布针对人工智能驱动的网络攻击进入紧急状态 - The Hill",
-          "desc": "这 5 个州已宣布针对人工智能驱动的网络攻击进入紧急状态",
-          "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMGpnSzlhd2ducDd3bzV0Tkk3UDRHUzdGcGg3dUtiYTh2YklUZmdBV3I4NmhXT3ltSVVMWUljV0xHZnlOU1RsYl9WV1lOWWtMbGswOVVTX2NBX2FwSG12bENUNmRtYTh5b3J5cW1CYVdfcnV5cTRRVTdSWWJtUms5cU1peUN1Z2JMekJGeWtEVnJYTWp2ZkwtS3RVclo4eV9JS1BQdEV4TE0xQdIBrwFBVV95cUxQZ3ZXb3ZKNTNEeXBha29jSjZVTVlwRDBPLWpYSkhSMDFzVXc5ZXNYeXdTc2E0Z1dsRUxaSVk1X1hwSFR5c013WkRreHlIeW43X21Cc1J6QlJoVXdoYzA4d3YyblJ4WHZ3RXNNVGMxLWVWSGZJclhMcGFuUERQZHFCSUpvLUtDOEhNOGZQRzVIa0F3RHZwaTdJY2pzZ2EyZ2xLdXZRWEVLRUplVHZzeW8w?oc=5",
-          "timestamp": "20:49:00Z",
-          "source": "The Hill",
+          "title": "四个人，60 天：这个 AI 模型能否挑战科技巨头？ - 欧洲新闻网",
+          "desc": "四个人，60 天：这个 AI 模型能否挑战科技巨头？  欧洲新闻网",
+          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNXhCUGFKU2FDSXNwdnFVc2QwRFRSTWUyZzdhZzBJZnMyX19iY3RueVFBWDN3NE1uVzRBMk93cGxWV05xNjVGSFVrMjF3X0VHX0M5bXRXamwzQV9SVl9YSGFxTEdUeTRjUkpOWmx2cGhFUm81aUhRX2dHbU0wYmxsRjk0V24xRHhhbXJ5RmtzMWMtN0JpUER0WmFrdGMtY2FsdXdpek50Vms?oc=5",
+          "timestamp": "14:27:43Z",
+          "source": "Euronews.com",
           "sentiment_score": 0.0
         },
         {
-          "title": "谷歌将同意视为人工智能竞赛中的“减速带”——10 亿美元的错误计算 - 英国卫报",
-          "desc": "谷歌将同意视为人工智能竞赛中的“减速带”——10 亿美元的错误计算",
-          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUzVYc0NBbnZjTzQ2RHh2VktRSFVKUUx6S3hyV3hKc2xrdG1iNGl4Q0pxSjd1UVhFQWIza3VfZ19sNnRJbWY5U05leGlTWmEzYzFCRV9ESlJRaGtUY1lkRllVSUgtZTRxWFdXbnBlbjUtQ1dEaG1FaElnZVl4STMxS0V3?oc=5",
-          "timestamp": "12:00:00Z",
+          "title": "埃隆·马斯克 (Elon Musk) 如何复制 Anthropic 的 A.I.并被抓 - 纽约时报",
+          "desc": "埃隆·马斯克 (Elon Musk) 如何复制 Anthropic 的 A.I.并被《纽约时报》抓住",
+          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTHo3ZEZ5dGFTVEI4Vy04RlozYVltcTlqUW9Da0p1TnBpVUw3TldYb3VhTzc0bEdQaWYzNy1CZmNGZHJoczJNclNkbGk5OExScXJTZ0J6LXZlYmVRdGR3SFplOHZaWXZRSy12NTVLdDBTWl8xbU4zb2t0YVh5ajctS3NwejRoSDhFa3RPT1Q2blM?oc=5",
+          "timestamp": "15:27:25Z",
+          "source": "The New York Times",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "纽约人工智能安全法生效，要求开发者在72小时内报告严重事件 - 路透中文网",
+          "desc": "纽约人工智能安全法生效，要求开发者在 72 小时内报告严重事件 路透",
+          "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOTU5UOW9acFZRLXJWbGl4NGtGWU1haThZUWsyZUJvTnZiUmZQcXA3cjZqcFhycjVqWFpVaE1RbzdLMkpVbXQ3bEt5WXZ6M1dTaXVLS0tXM3MxY3U1Qi01NlkyMzNjTzVHcEk1bEk5YmNsX3F0d0VxUG90ZGRyeEFwTG9ESkxMQkp6N0JsLUZVN0h2aFZsTldfS05hME1icVMyQloxcDJsWVktT3l0RkdLaGFEbGJKZWtyUlhtTkdEZ29mMW40?oc=5",
+          "timestamp": "11:43:52Z",
+          "source": "Reuters",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "中国提出法律遏制人工智能模型失控，为美国安全协议带来希望 - 英国卫报",
+          "desc": "中国提出法律遏制人工智能模型失控，为美国安全协议带来希望 - 卫报",
+          "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPVHM4dlp5QUFIVHRXU0V3QlY5TmJGZW9rWWVaS0thYzkybTlhelVMMmd1TUFlY1cxOFMyNzFVcVpmbXZaRENSLVVaWFJtZXNZVTJwMzd0dXNDTGpIX1RuTlV4MzBvSkxjR1MydGpEZG92MTVYVUE3MzlBMW1IY3c1eE9FRDhxNTkwbl9MeGg3ckkyeFJUZmNSSlpBcFVCdw?oc=5",
+          "timestamp": "18:33:00Z",
           "source": "The Guardian",
-          "sentiment_score": 0.0
-        },
-        {
-          "title": "人工智能似乎并没有提高生产力——《经济学人》",
-          "desc": "人工智能似乎并没有提高生产力《经济学人》",
-          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNRjVKZUpOMFd3QkYxOVJmaU5NbXZaQkxxYUhVeU9PZnJlaTAxQTIzWWk3NjhLQ3FaX3ltRHdEdjFFeFozUzdXbVpYVk95YUtmR0dWWEVIWG1tdzlTeWx3M01vOEd2S2txb2xVQVFtRDFmR2sxbW9Hem9PMXRIcVUySGFXYzBNbmRLbzRMM0pQam0xWGJPUUd1NkUtQnRsYnhidUxz?oc=5",
-          "timestamp": "11:08:31Z",
-          "source": "The Economist",
           "sentiment_score": 0.0
         }
       ]
@@ -205,19 +205,19 @@
       },
       "items": [
         {
-          "title": "2026年，地缘政治对投资者来说占据主导地位 - 雅虎财经",
-          "desc": "2026 年，地缘政治占据了投资者的主导地位 雅虎财经",
-          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
-          "timestamp": "19:31:55Z",
-          "source": "Yahoo Finance",
-          "sentiment_score": 0.0
-        },
-        {
           "title": "战争、黑客和人工智能竞赛位列投资者 2027 年地缘政治风险观察名单的首位 - 路透中文网",
           "desc": "战争、黑客和人工智能竞赛位列投资者 2027 年地缘政治风险观察名单的首位 路透",
           "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMUtqc3J1d0VHZlZDOFFQdnI1WVVqODNwa2tNR3l3ZkU2Uk01LV9GXzdLX3MyV19xRGliN1N0emZSMHpkUUNRN2g5NmZaX2xGdGNfcXdoTEFHbG9WTDV2U0IyUTl1NXN4bmdScU8tbUJqYTA3QzcyVVVyamotSHhETUhVdTFlU09GOU5Na3lnZG5qWnBCVGNveEttYnB3TnB3dTJlcmpDdzZQc1JTZWJhd1JBMA?oc=5",
           "timestamp": "17:40:49Z",
           "source": "Reuters",
+          "sentiment_score": 0.0
+        },
+        {
+          "title": "2026年，地缘政治对投资者来说占据主导地位 - 雅虎财经",
+          "desc": "2026 年，地缘政治占据了投资者的主导地位 雅虎财经",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPM1NPaGRWNlViV0pzVU9fZFZFN3l5R1FVa3RxS0E4SWZLVVNhUXZBVnNBT0FRUTNFYW5CUUJfXzl3MDhSOGExcFZOa3hZRWdnSlpQZFVRMm05dUdBTko2QXZNSFVXNE9rN2tjVkRRT0txMHN4SGdndzhZanFNYzlYb2VadkVTM1NEQklOTFUwdWJ6dmZqTWVKekVFSVIzTXFaczlRcWw4TXl2RGh1?oc=5",
+          "timestamp": "19:31:55Z",
+          "source": "Yahoo Finance",
           "sentiment_score": 0.0
         },
         {
@@ -237,11 +237,11 @@
           "sentiment_score": 0.0
         },
         {
-          "title": "欧洲和中国的生物技术桥梁在地缘政治下垮塌 - 《亚洲时报》",
-          "desc": "欧洲和中国的生物技术桥梁在地缘政治下垮塌 亚洲时报",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOdE1ybVR0ZUR3VlRFWXBxLWNKdlRFSUVJSURjZVhfbkxrQXpkNHV5R1hHR0MyRDZDcVROVGhCVUp3aENoQkZ4Qm4yU2txaUd0akFZUHJuR3AwWlRyUUV2ZUFLTXBoV1oySUx6UGIzQVhjWVpoZ05NUmIySm1TRkh5a3FNQlptS2ZNeU9fUVdtc2Zia19h?oc=5",
-          "timestamp": "04:35:09Z",
-          "source": "Asia Times",
+          "title": "古巴、台湾和美国的战略盘算 - 地缘政治未来",
+          "desc": "古巴、台湾和美国的战略盘算地缘政治未来",
+          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4wUTFPN20tdmpHeVZFblg1REw5QzZJMlBaREtZVW9uYkM5ZEc2MVFfWVNGa2l1azczQS1qUkpOZ0lGRVVsV0hJc1QxbzlUMWlaWExCUlh5UmJvd2luajF5ZVh2V0xSQkpWTUZXa29RcWZMeFFwUDJmbWJFT0dYXzg?oc=5",
+          "timestamp": "11:00:52Z",
+          "source": "Geopolitical Futures",
           "sentiment_score": 0.0
         }
       ]
@@ -250,14 +250,14 @@
   "market_sentiment": [
     {
       "label": "贵金属（黄金/白银）",
-      "value": 0.0,
-      "sentiment": "震荡中性 (评分: 0.0)",
+      "value": -0.1,
+      "sentiment": "震荡中性 (评分: -0.1)",
       "sentiment_type": "neu"
     },
     {
       "label": "能源（石油/天然气）",
-      "value": -0.1,
-      "sentiment": "高波动震荡 (评分: -0.1)",
+      "value": 0.0,
+      "sentiment": "高波动震荡 (评分: 0.0)",
       "sentiment_type": "neu"
     },
     {
